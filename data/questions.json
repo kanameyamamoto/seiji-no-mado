@@ -12,15 +12,15 @@
   }
  ],
  "count": {
-  "衆議院": 2351,
+  "衆議院": 2353,
   "参議院": 1890
  },
  "count_by_status": {
-  "答弁あり": 4143,
+  "答弁あり": 4145,
   "答弁待ち": 98,
   "撤回": 0
  },
- "checked": "2026-11-28",
+ "checked": "2026-11-30",
  "items": [
   {
    "id": "shu-222-1",
@@ -464,10 +464,11 @@
    "submitter": "緒方林太郎",
    "member": "shu-46baebb4",
    "kaiha": "志士の会",
-   "status": "答弁待ち",
-   "status_text": "内閣転送",
+   "status": "答弁あり",
+   "status_text": "答弁受理",
    "submitted": "2026-11-13",
    "forwarded": "2026-11-24",
+   "answered": "2026-11-27",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222025.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222025.htm"
   },
@@ -480,10 +481,11 @@
    "submitter": "河村たかし",
    "member": "shu-766114b0",
    "kaiha": "無所属",
-   "status": "答弁待ち",
-   "status_text": "内閣転送",
+   "status": "答弁あり",
+   "status_text": "答弁受理",
    "submitted": "2026-11-17",
    "forwarded": "2026-11-24",
+   "answered": "2026-11-27",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222026.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222026.htm"
   },
@@ -531,6 +533,36 @@
    "submitted": "2026-11-26",
    "question_url": "",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222029.htm"
+  },
+  {
+   "id": "shu-222-30",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 30,
+   "title": "高齢者虐待事案における介護事業者及び関係職員の個人情報保護と記録開示・提供の在り方に関する質問主意書",
+   "submitter": "早稲田ゆき",
+   "member": "shu-7f523b74",
+   "kaiha": "中道",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-11-27",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222030.htm"
+  },
+  {
+   "id": "shu-222-31",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 31,
+   "title": "政府備蓄米の無償交付におけるこども食堂の対象者及び交付要件の見直しに関する質問主意書",
+   "submitter": "早稲田ゆき",
+   "member": "shu-7f523b74",
+   "kaiha": "中道",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-11-27",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222031.htm"
   },
   {
    "id": "san-222-1",
