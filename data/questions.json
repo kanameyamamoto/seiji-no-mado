@@ -13,14 +13,14 @@
  ],
  "count": {
   "衆議院": 2353,
-  "参議院": 1890
+  "参議院": 1891
  },
  "count_by_status": {
   "答弁あり": 4145,
-  "答弁待ち": 98,
+  "答弁待ち": 99,
   "撤回": 0
  },
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "items": [
   {
    "id": "shu-222-1",
@@ -470,6 +470,7 @@
    "forwarded": "2026-11-24",
    "answered": "2026-11-27",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222025.htm",
+   "answer_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b222025.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222025.htm"
   },
   {
@@ -487,6 +488,7 @@
    "forwarded": "2026-11-24",
    "answered": "2026-11-27",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222026.htm",
+   "answer_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b222026.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222026.htm"
   },
   {
@@ -499,9 +501,10 @@
    "member": "shu-babc0620",
    "kaiha": "無所属",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-11-20",
-   "question_url": "",
+   "forwarded": "2026-11-30",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222027.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222027.htm"
   },
   {
@@ -514,9 +517,10 @@
    "member": "shu-36a76e13",
    "kaiha": "中道",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-11-25",
-   "question_url": "",
+   "forwarded": "2026-11-30",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222028.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222028.htm"
   },
   {
@@ -977,6 +981,7 @@
    "forwarded": "2026-11-16",
    "answered": "2026-11-20",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222026.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222026.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222026.htm"
   },
   {
@@ -992,6 +997,7 @@
    "forwarded": "2026-11-16",
    "answered": "2026-11-20",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222027.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222027.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222027.htm"
   },
   {
@@ -1007,6 +1013,7 @@
    "forwarded": "2026-11-16",
    "answered": "2026-11-20",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222028.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222028.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222028.htm"
   },
   {
@@ -1122,6 +1129,7 @@
    "member": "san-7019031",
    "status": "答弁待ち",
    "submitted": "2026-11-20",
+   "forwarded": "2026-11-30",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222036.htm"
   },
@@ -1135,6 +1143,7 @@
    "member": "san-7025012",
    "status": "答弁待ち",
    "submitted": "2026-11-20",
+   "forwarded": "2026-11-30",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222037.htm"
   },
@@ -1176,6 +1185,19 @@
    "submitted": "2026-11-26",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222040.htm"
+  },
+  {
+   "id": "san-222-41",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 41,
+   "title": "沖縄県北部やんばる地域における米軍北部訓練場跡地の廃棄物等の調査及び回収に関する質問主意書",
+   "submitter": "高良 沙哉",
+   "member": "san-7025027",
+   "status": "答弁待ち",
+   "submitted": "2026-11-30",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222041.htm"
   },
   {
    "id": "shu-221-1",
