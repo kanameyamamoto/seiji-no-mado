@@ -12,11 +12,11 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 96,
+  "意見募集中": 97,
   "結果待ち": 2,
-  "結果公示": 119
+  "結果公示": 124
  },
- "checked": "2026-12-01",
+ "checked": "2026-12-03",
  "items": [
   {
    "id": "550004449",
@@ -36,6 +36,16 @@
    "deadline": "2027-01-04",
    "category": "民事",
    "office": "法務省民事局参事官室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261037",
+   "title": "「船員手帳に関する政令の一部を改正する政令案」に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261037&Mode=0",
+   "published": "2026-12-01",
+   "deadline": "2026-12-31",
+   "category": "海運",
+   "office": "国土交通省海事局船員政策課",
    "status": "意見募集中"
   },
   {
@@ -1014,6 +1024,32 @@
    "status": "結果待ち"
   },
   {
+   "id": "185001513",
+   "title": "デジタルな形態を含む教科書の発行・採択等に関する指針の策定に向けて（素案）に関する意見募集（パブリックコメント）の結果について",
+   "result_title": "デジタルな形態を含む教科書の発行・採択等に関する指針の策定に向けて（素案）に関する意見募集（パブリックコメント）の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001513&Mode=1",
+   "result_date": "2026-12-02",
+   "published": "2026-10-23",
+   "deadline": "2026-11-08",
+   "category": "教育",
+   "office": "文部科学省初等中等教育局教科書課",
+   "opinions": 6487,
+   "status": "結果公示"
+  },
+  {
+   "id": "595320043",
+   "title": "J－クレジット制度文書の改定案に対するパブリックコメントの募集結果",
+   "result_title": "J－クレジット制度文書の改定案に対するパブリックコメントの募集結果",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595320043&Mode=1",
+   "result_date": "2026-12-01",
+   "published": "2026-10-21",
+   "deadline": "2026-11-04",
+   "category": "環境保全",
+   "office": "経済産業省GXグループ環境政策課GX推進企画室",
+   "opinions": 0,
+   "status": "結果公示"
+  },
+  {
    "id": "155261232",
    "title": "「航空従事者技能証明等に関する事務処理要領」等の一部改正（案）に関する意見公募の結果について",
    "result_title": "「航空従事者技能証明等に関する事務処理要領」等の一部改正（案）に関する意見公募の結果について",
@@ -1248,6 +1284,20 @@
    "status": "結果公示"
   },
   {
+   "id": "155260935",
+   "title": "「一般乗用旅客自動車運送事業標準運送約款等の一部を改正する告示案に関する意見募集について」に関する意見募集結果について",
+   "result_title": "「一般乗用旅客自動車運送事業標準運送約款等の一部を改正する告示案に関する意見募集について」に関する意見募集結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155260935&Mode=1",
+   "result_date": "2026-12-01",
+   "published": "2026-10-05",
+   "deadline": "2026-11-03",
+   "category": "陸運",
+   "office": "国土交通省物流・自動車局旅客課",
+   "opinions": 23,
+   "promulgated": "2026-12-01",
+   "status": "結果公示"
+  },
+  {
    "id": "155260407",
    "title": "「地方税法施行規則附則第６条第30項に基づく国土交通大臣の証明について」及び「申請書兼証明書」の案",
    "result_title": "「地方税法施行規則附則第６条第30項に基づく国土交通大臣の証明について」及び「申請書兼証明書」の案に関する意見募集の結果について",
@@ -1356,6 +1406,20 @@
    "office": "国土交通省住宅局建築指導課・参事官（建築企画担当）付",
    "opinions": 43,
    "promulgated": "2026-11-18",
+   "status": "結果公示"
+  },
+  {
+   "id": "495260195",
+   "title": "社会福祉法施行令等の一部を改正する政令案",
+   "result_title": "社会福祉法施行令等の一部を改正する政令案に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260195&Mode=1",
+   "result_date": "2026-12-02",
+   "published": "2026-09-25",
+   "deadline": "2026-10-25",
+   "category": "社会福祉",
+   "office": "厚生労働省社会・援護局地域福祉課",
+   "opinions": 12,
+   "promulgated": "2026-12-02",
    "status": "結果公示"
   },
   {
@@ -1602,7 +1666,7 @@
    "deadline": "2026-10-15",
    "category": "国家公務員",
    "office": "人事院事務総局人材局企画課制度第一班",
-   "opinions": 0,
+   "opinions": 2,
    "promulgated": "2026-12-01",
    "status": "結果公示"
   },
@@ -2135,7 +2199,7 @@
   {
    "id": "495260119",
    "title": "医療機器に係る日本産業規格の改正案に関する御意見の募集の結果について",
-   "result_title": "医療機器に係る日本産業規格の改正案に関する御意見の募集の結果について",
+   "result_title": "医療機器に係る日本産業規格の制定案に関する御意見の募集の結果について",
    "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260119&Mode=1",
    "result_date": "2026-11-30",
    "published": "2026-07-28",
@@ -2562,6 +2626,20 @@
    "office": "金融庁",
    "opinions": 0,
    "promulgated": "2026-11-24",
+   "status": "結果公示"
+  },
+  {
+   "id": "198026302",
+   "title": "「実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則」の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_title": "「実用発電用原子炉の設置、運転等に関する規則及び研究開発段階発電用原子炉の設置、運転等に関する規則の一部を改正する規則」の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=198026302&Mode=1",
+   "result_date": "2026-12-02",
+   "published": "",
+   "deadline": "",
+   "category": "工業",
+   "office": "原子力規制庁　原子力規制部原子力規制企画課",
+   "opinions": 0,
+   "promulgated": "2026-12-02",
    "status": "結果公示"
   },
   {

@@ -12,15 +12,15 @@
   }
  ],
  "count": {
-  "衆議院": 2353,
-  "参議院": 1891
+  "衆議院": 2354,
+  "参議院": 1892
  },
  "count_by_status": {
-  "答弁あり": 4145,
+  "答弁あり": 4147,
   "答弁待ち": 99,
   "撤回": 0
  },
- "checked": "2026-12-01",
+ "checked": "2026-12-03",
  "items": [
   {
    "id": "shu-222-1",
@@ -535,7 +535,7 @@
    "status": "答弁待ち",
    "status_text": "質問受理",
    "submitted": "2026-11-26",
-   "question_url": "",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222029.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222029.htm"
   },
   {
@@ -550,7 +550,7 @@
    "status": "答弁待ち",
    "status_text": "質問受理",
    "submitted": "2026-11-27",
-   "question_url": "",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222030.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222030.htm"
   },
   {
@@ -565,8 +565,23 @@
    "status": "答弁待ち",
    "status_text": "質問受理",
    "submitted": "2026-11-27",
-   "question_url": "",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222031.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222031.htm"
+  },
+  {
+   "id": "shu-222-32",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 32,
+   "title": "入院時の病院都合による差額ベッド代徴収に関する質問主意書",
+   "submitter": "辰巳孝太郎",
+   "member": "shu-e8fcd618",
+   "kaiha": "日本共産党",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-01",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222032.htm"
   },
   {
    "id": "san-222-1",
@@ -1029,6 +1044,7 @@
    "forwarded": "2026-11-18",
    "answered": "2026-11-24",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222029.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222029.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222029.htm"
   },
   {
@@ -1044,6 +1060,7 @@
    "forwarded": "2026-11-18",
    "answered": "2026-11-24",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222030.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222030.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222030.htm"
   },
   {
@@ -1058,7 +1075,7 @@
    "submitted": "2026-11-16",
    "forwarded": "2026-11-24",
    "answered": "2026-11-27",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222031.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222031.htm"
   },
   {
@@ -1073,7 +1090,7 @@
    "submitted": "2026-11-16",
    "forwarded": "2026-11-24",
    "answered": "2026-11-27",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222032.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222032.htm"
   },
   {
@@ -1088,7 +1105,7 @@
    "submitted": "2026-11-17",
    "forwarded": "2026-11-24",
    "answered": "2026-11-27",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222033.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222033.htm"
   },
   {
@@ -1099,9 +1116,10 @@
    "title": "日本国内から海外の予測市場を利用する行為と賭博罪の成否に関する質問主意書",
    "submitter": "小西 洋之",
    "member": "san-7010024",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-11-19",
    "forwarded": "2026-11-25",
+   "answered": "2026-12-01",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222034.htm"
   },
@@ -1113,9 +1131,10 @@
    "title": "旅館業施設の管理及び行政機関の連携に関する質問主意書",
    "submitter": "小西 洋之",
    "member": "san-7010024",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-11-19",
    "forwarded": "2026-11-25",
+   "answered": "2026-12-01",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222035.htm"
   },
@@ -1198,6 +1217,19 @@
    "submitted": "2026-11-30",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222041.htm"
+  },
+  {
+   "id": "san-222-42",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 42,
+   "title": "ＣＥＶ補助金の申請受付終了に伴う購入者への影響と制度の運用に関する質問主意書",
+   "submitter": "石垣 のりこ",
+   "member": "san-7019003",
+   "status": "答弁待ち",
+   "submitted": "2026-12-01",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222042.htm"
   },
   {
    "id": "shu-221-1",
