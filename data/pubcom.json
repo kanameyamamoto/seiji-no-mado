@@ -12,12 +12,22 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 97,
-  "結果待ち": 2,
-  "結果公示": 124
+  "意見募集中": 96,
+  "結果待ち": 4,
+  "結果公示": 128
  },
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "items": [
+  {
+   "id": "095260980",
+   "title": "トルクロホスメチルに係る食品健康影響評価に関する審議結果（案）についての意見・情報の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260980&Mode=0",
+   "published": "2026-12-02",
+   "deadline": "2026-12-31",
+   "category": "国民生活の安全・安心の確保",
+   "office": "【本件連絡先】",
+   "status": "意見募集中"
+  },
   {
    "id": "550004449",
    "title": "植物防疫法施行規則の一部を改正する省令案（台湾産マンゴウの生果実及びベトナム産ザーサイン種ポメロの生果実の輸入解禁関係）等についての意見・情報の募集について",
@@ -961,7 +971,7 @@
    "deadline": "2026-12-03",
    "category": "農業",
    "office": "農林水産省農産局農産政策部　技術普及課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "495260249",
@@ -971,7 +981,7 @@
    "deadline": "2026-12-03",
    "category": "社会福祉",
    "office": "厚生労働省社会・援護局福祉基盤課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "495260233",
@@ -1295,6 +1305,20 @@
    "office": "国土交通省物流・自動車局旅客課",
    "opinions": 23,
    "promulgated": "2026-12-01",
+   "status": "結果公示"
+  },
+  {
+   "id": "235040017",
+   "title": "「公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令（案）」に関する御",
+   "result_title": "「公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令（案）」に関する御意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=235040017&Mode=1",
+   "result_date": "2026-12-02",
+   "published": "2026-10-01",
+   "deadline": "2026-10-30",
+   "category": "国民生活の安全・安心の確保",
+   "office": "消費者庁参事官（公益通報・協働担当）（",
+   "opinions": 8,
+   "promulgated": "2026-12-02",
    "status": "結果公示"
   },
   {
@@ -2556,6 +2580,48 @@
    "office": "財務省理財局国債企画課法規係",
    "opinions": 0,
    "promulgated": "2026-11-02",
+   "status": "結果公示"
+  },
+  {
+   "id": "395103266",
+   "title": "水酸化カリウムに対して課する不当廉売関税に関する政令の一部を改正する政令について",
+   "result_title": "水酸化カリウムに対して課する不当廉売関税に関する政令の一部を改正する政令について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=395103266&Mode=1",
+   "result_date": "2026-12-02",
+   "published": "",
+   "deadline": "",
+   "category": "国税",
+   "office": "財務省関税局関税課企画第一係",
+   "opinions": 0,
+   "promulgated": "2026-12-02",
+   "status": "結果公示"
+  },
+  {
+   "id": "395103265",
+   "title": "ビスフェノールAに対して課する不当廉売関税に関する政令について",
+   "result_title": "ビスフェノールAに対して課する不当廉売関税に関する政令について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=395103265&Mode=1",
+   "result_date": "2026-12-02",
+   "published": "",
+   "deadline": "",
+   "category": "国税",
+   "office": "財務省関税局関税課企画第一係",
+   "opinions": 0,
+   "promulgated": "2026-12-02",
+   "status": "結果公示"
+  },
+  {
+   "id": "395103264",
+   "title": "溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する政令の一部を改正する政令について",
+   "result_title": "溶融亜鉛めっき鋼帯及び鋼板に対して課する暫定的な不当廉売関税に関する政令の一部を改正する政令について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=395103264&Mode=1",
+   "result_date": "2026-12-02",
+   "published": "",
+   "deadline": "",
+   "category": "国税",
+   "office": "財務省関税局関税課企画第一係",
+   "opinions": 0,
+   "promulgated": "2026-12-02",
    "status": "結果公示"
   },
   {

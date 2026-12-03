@@ -13,14 +13,14 @@
  ],
  "count": {
   "衆議院": 2354,
-  "参議院": 1892
+  "参議院": 1900
  },
  "count_by_status": {
   "答弁あり": 4147,
-  "答弁待ち": 99,
+  "答弁待ち": 107,
   "撤回": 0
  },
- "checked": "2026-12-03",
+ "checked": "2026-12-04",
  "items": [
   {
    "id": "shu-222-1",
@@ -533,8 +533,9 @@
    "member": "shu-766114b0",
    "kaiha": "無所属",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-11-26",
+   "forwarded": "2026-12-02",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222029.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222029.htm"
   },
@@ -548,8 +549,9 @@
    "member": "shu-7f523b74",
    "kaiha": "中道",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-11-27",
+   "forwarded": "2026-12-02",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222030.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222030.htm"
   },
@@ -563,8 +565,9 @@
    "member": "shu-7f523b74",
    "kaiha": "中道",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-11-27",
+   "forwarded": "2026-12-02",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222031.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222031.htm"
   },
@@ -1120,7 +1123,7 @@
    "submitted": "2026-11-19",
    "forwarded": "2026-11-25",
    "answered": "2026-12-01",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222034.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222034.htm"
   },
   {
@@ -1135,7 +1138,7 @@
    "submitted": "2026-11-19",
    "forwarded": "2026-11-25",
    "answered": "2026-12-01",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222035.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222035.htm"
   },
   {
@@ -1176,6 +1179,7 @@
    "member": "san-7025027",
    "status": "答弁待ち",
    "submitted": "2026-11-26",
+   "forwarded": "2026-12-02",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222038.htm"
   },
@@ -1189,6 +1193,7 @@
    "member": "san-7025027",
    "status": "答弁待ち",
    "submitted": "2026-11-26",
+   "forwarded": "2026-12-02",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222039.htm"
   },
@@ -1202,6 +1207,7 @@
    "member": "san-7025027",
    "status": "答弁待ち",
    "submitted": "2026-11-26",
+   "forwarded": "2026-12-02",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222040.htm"
   },
@@ -1230,6 +1236,110 @@
    "submitted": "2026-12-01",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222042.htm"
+  },
+  {
+   "id": "san-222-43",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 43,
+   "title": "陸上自衛隊・現地情報隊による「個人ＢＳＤ報告書」に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-02",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222043.htm"
+  },
+  {
+   "id": "san-222-44",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 44,
+   "title": "取調べの可視化に関する質問主意書",
+   "submitter": "牧山 ひろえ",
+   "member": "san-7007055",
+   "status": "答弁待ち",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222044.htm"
+  },
+  {
+   "id": "san-222-45",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 45,
+   "title": "選択的夫婦別氏制度導入の停滞に関する質問主意書",
+   "submitter": "牧山 ひろえ",
+   "member": "san-7007055",
+   "status": "答弁待ち",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222045.htm"
+  },
+  {
+   "id": "san-222-46",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 46,
+   "title": "在留手数料引上げに係るパブリックコメントに関する質問主意書",
+   "submitter": "牧山 ひろえ",
+   "member": "san-7007055",
+   "status": "答弁待ち",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222046.htm"
+  },
+  {
+   "id": "san-222-47",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 47,
+   "title": "高齢者の孤独・孤立防止に関する質問主意書",
+   "submitter": "牧山 ひろえ",
+   "member": "san-7007055",
+   "status": "答弁待ち",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222047.htm"
+  },
+  {
+   "id": "san-222-48",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 48,
+   "title": "国際会議に係る行政文書の保存期間に関する質問主意書",
+   "submitter": "牧山 ひろえ",
+   "member": "san-7007055",
+   "status": "答弁待ち",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222048.htm"
+  },
+  {
+   "id": "san-222-49",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 49,
+   "title": "新型コロナワクチンの費用対効果評価、利益とリスクの情報提供及び予防接種データベースによる安全性検証体制に関する質問主意書",
+   "submitter": "岩本 麻奈",
+   "member": "san-7025038",
+   "status": "答弁待ち",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222049.htm"
+  },
+  {
+   "id": "san-222-50",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 50,
+   "title": "新型コロナウイルスワクチンの脂質ナノ粒子成分ＡＬＣ―〇三一五の立体異性体に係る品質評価及び新たな科学的知見への対応に関する質問主意書",
+   "submitter": "岩本 麻奈",
+   "member": "san-7025038",
+   "status": "答弁待ち",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222050.htm"
   },
   {
    "id": "shu-221-1",
