@@ -12,12 +12,72 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 96,
+  "意見募集中": 102,
   "結果待ち": 4,
-  "結果公示": 128
+  "結果公示": 133
  },
  "checked": "2026-12-04",
  "items": [
+  {
+   "id": "495260281",
+   "title": "「特定個人情報保護評価書（全項目評価書）（案）」に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260281&Mode=0",
+   "published": "2026-12-04",
+   "deadline": "2027-01-04",
+   "category": "厚生",
+   "office": "厚生労働省健康・生活衛生局生活衛生課指導係",
+   "status": "意見募集中"
+  },
+  {
+   "id": "195260085",
+   "title": "国及び独立行政法人等における温室効果ガス等の排出の削減に配慮した契約の推進に関する基本方針の改定案に対する意見募集（パブリック・コメント）について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260085&Mode=0",
+   "published": "2026-12-04",
+   "deadline": "2027-01-05",
+   "category": "環境保全",
+   "office": "環境省大臣官房環境経済課（製品対策・グリーン契約推進係）",
+   "status": "意見募集中"
+  },
+  {
+   "id": "170000252",
+   "title": "元自衛官の再任用に関する訓令の一部を改正する訓令案に関する意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=170000252&Mode=0",
+   "published": "2026-12-04",
+   "deadline": "2027-01-05",
+   "category": "防衛",
+   "office": "防衛省人事教育局人事計画・補任課 （",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260283",
+   "title": "「確定拠出年金制度について」及び「確定給付企業年金制度について」の一部改正案及び「確定拠出年金の企業型年金に係る規約の承認基準等について」及び「確定給付企業年金の規約の承認及び認可の基準等について」の一部改正案に関する御意見募集（パブリックコメント）について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260283&Mode=0",
+   "published": "2026-12-03",
+   "deadline": "2027-01-01",
+   "category": "社会保険",
+   "office": "厚生労働年金局企業年金・個人年金課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "240000135",
+   "title": "「個人情報の保護に関する法律に係る英国域内から英国十分性認定により移転を受けた個人データの取扱いに関する補完的ルール（案）」に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=240000135&Mode=0",
+   "published": "2026-12-03",
+   "deadline": "2027-01-03",
+   "category": "国民生活の安全・安心の確保",
+   "office": "個人情報保護委員会事務局（国際室）",
+   "status": "意見募集中"
+  },
+  {
+   "id": "141000249",
+   "title": "児童扶養手当システムに関して内閣総理大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の実装区分及び適合基準日並びに様式及び細目の一部を改正する件（案）に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000249&Mode=0",
+   "published": "2026-12-03",
+   "deadline": "2026-12-16",
+   "category": "社会福祉",
+   "office": "こども家庭庁支援局家庭福祉課企画係",
+   "status": "意見募集中"
+  },
   {
    "id": "095260980",
    "title": "トルクロホスメチルに係る食品健康影響評価に関する審議結果（案）についての意見・情報の募集について",
@@ -1074,6 +1134,20 @@
    "status": "結果公示"
   },
   {
+   "id": "495260213",
+   "title": "資金移動業者の口座への賃金支払に関する資金移動業者向けガイドライン（改正案）",
+   "result_title": "資金移動業者の口座への賃金支払に関する資金移動業者向けガイドライン（改正案）に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260213&Mode=1",
+   "result_date": "2026-12-03",
+   "published": "2026-10-16",
+   "deadline": "2026-11-16",
+   "category": "労働",
+   "office": "厚生労働省労働基準局賃金課",
+   "opinions": 11,
+   "promulgated": "2026-12-03",
+   "status": "結果公示"
+  },
+  {
    "id": "155260416",
    "title": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令案",
    "result_title": "都市再生特別措置法等の一部を改正する法律の施行に伴う国土交通省関係省令の整備等に関する省令案に関する意見募集の結果について",
@@ -1319,6 +1393,20 @@
    "office": "消費者庁参事官（公益通報・協働担当）（",
    "opinions": 8,
    "promulgated": "2026-12-02",
+   "status": "結果公示"
+  },
+  {
+   "id": "195260060",
+   "title": "南極地域の環境の保護に関する法律施行規則の一部を改正する省令案に対する意見（パブリックコメント）の募集結果について",
+   "result_title": "南極地域の環境の保護に関する法律施行規則の一部を改正する省令案に対する意見（パブリックコメント）の募集結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260060&Mode=1",
+   "result_date": "2026-12-04",
+   "published": "2026-10-01",
+   "deadline": "2026-10-31",
+   "category": "環境保全",
+   "office": "環境省自然環境局自然環境計画課生物多様性戦略推進室",
+   "opinions": 9,
+   "promulgated": "2026-12-10",
    "status": "結果公示"
   },
   {
@@ -1905,6 +1993,20 @@
    "status": "結果公示"
   },
   {
+   "id": "195260056",
+   "title": "土壌溶出量基準に適合しない汚染状態にある土壌が要措置区域内の帯水層に接する場合における土地の形質の変更の施行方法の基準を定める件の一部改正案等に対する意見募集（パブリック・コメント）の結果について",
+   "result_title": "土壌溶出量基準に適合しない汚染状態にある土壌が要措置区域内の帯水層に接する場合における土地の形質の変更の施行方法の基準を定める件の一部改正案等に対する意見募集（パブリック・コメント）の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260056&Mode=1",
+   "result_date": "2026-12-04",
+   "published": "2026-09-03",
+   "deadline": "2026-10-03",
+   "category": "環境保全",
+   "office": "環境省水・大気環境局環境管理課環境汚染対策室",
+   "opinions": 88,
+   "promulgated": "2026-12-04",
+   "status": "結果公示"
+  },
+  {
    "id": "495260176",
    "title": "「生物学的製剤基準の一部を改正する件（案）」",
    "result_title": "「生物学的製剤基準の一部を改正する件（案）」に関する意見募集の結果について",
@@ -2245,6 +2347,20 @@
    "office": "厚生労働省医薬局総務課",
    "opinions": 8,
    "promulgated": "2026-11-30",
+   "status": "結果公示"
+  },
+  {
+   "id": "185001501",
+   "title": "第４期スポーツ基本計画（中間報告）に関するパブリック・コメント（意見公募手続）の結果について",
+   "result_title": "第４期スポーツ基本計画（中間報告）に関するパブリック・コメント（意見公募手続）の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=185001501&Mode=1",
+   "result_date": "2026-12-04",
+   "published": "2026-07-28",
+   "deadline": "2026-08-26",
+   "category": "その他",
+   "office": "スポーツ庁政策課企画調整室",
+   "opinions": 204,
+   "promulgated": "2026-12-04",
    "status": "結果公示"
   },
   {
@@ -2706,6 +2822,20 @@
    "office": "原子力規制庁　原子力規制部原子力規制企画課",
    "opinions": 0,
    "promulgated": "2026-12-02",
+   "status": "結果公示"
+  },
+  {
+   "id": "195260086",
+   "title": "土壌汚染対策法施行規則の一部を改正する省令の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_title": "土壌汚染対策法施行規則の一部を改正する省令の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260086&Mode=1",
+   "result_date": "2026-12-04",
+   "published": "",
+   "deadline": "",
+   "category": "環境保全",
+   "office": "環境省水・大気環境局環境管理課環境汚染対策室",
+   "opinions": 0,
+   "promulgated": "2026-12-04",
    "status": "結果公示"
   },
   {

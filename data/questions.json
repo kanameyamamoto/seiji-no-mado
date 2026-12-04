@@ -12,12 +12,12 @@
   }
  ],
  "count": {
-  "衆議院": 2354,
+  "衆議院": 2358,
   "参議院": 1900
  },
  "count_by_status": {
   "答弁あり": 4147,
-  "答弁待ち": 107,
+  "答弁待ち": 111,
   "撤回": 0
  },
  "checked": "2026-12-04",
@@ -585,6 +585,66 @@
    "submitted": "2026-12-01",
    "question_url": "",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222032.htm"
+  },
+  {
+   "id": "shu-222-33",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 33,
+   "title": "化学物質過敏症の療養環境改善に関する質問主意書",
+   "submitter": "辰巳孝太郎",
+   "member": "shu-e8fcd618",
+   "kaiha": "日本共産党",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222033.htm"
+  },
+  {
+   "id": "shu-222-34",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 34,
+   "title": "育児休業給付金と育児休業手当金の支給要件の官民格差に関する質問主意書",
+   "submitter": "辰巳孝太郎",
+   "member": "shu-e8fcd618",
+   "kaiha": "日本共産党",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222034.htm"
+  },
+  {
+   "id": "shu-222-35",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 35,
+   "title": "国税総合管理システムの移行に伴う納税者への影響に関する質問主意書",
+   "submitter": "山本ジョージ",
+   "member": "shu-babc0620",
+   "kaiha": "無所属",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222035.htm"
+  },
+  {
+   "id": "shu-222-36",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 36,
+   "title": "住民基本台帳データの漏えいに関する質問主意書",
+   "submitter": "山本ジョージ",
+   "member": "shu-babc0620",
+   "kaiha": "無所属",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-03",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222036.htm"
   },
   {
    "id": "san-222-1",
