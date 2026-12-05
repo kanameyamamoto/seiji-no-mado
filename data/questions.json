@@ -13,14 +13,14 @@
  ],
  "count": {
   "衆議院": 2358,
-  "参議院": 1900
+  "参議院": 1908
  },
  "count_by_status": {
-  "答弁あり": 4147,
-  "答弁待ち": 111,
+  "答弁あり": 4149,
+  "答弁待ち": 117,
   "撤回": 0
  },
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "items": [
   {
    "id": "shu-222-1",
@@ -1139,6 +1139,7 @@
    "forwarded": "2026-11-24",
    "answered": "2026-11-27",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222031.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222031.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222031.htm"
   },
   {
@@ -1154,6 +1155,7 @@
    "forwarded": "2026-11-24",
    "answered": "2026-11-27",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222032.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222032.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222032.htm"
   },
   {
@@ -1169,6 +1171,7 @@
    "forwarded": "2026-11-24",
    "answered": "2026-11-27",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222033.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222033.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222033.htm"
   },
   {
@@ -1209,9 +1212,10 @@
    "title": "松山空港の進入管制業務の日本への移管及び民間航空の安全で円滑な運航の確保に関する質問主意書",
    "submitter": "ながえ 孝子",
    "member": "san-7019031",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-11-20",
    "forwarded": "2026-11-30",
+   "answered": "2026-12-04",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222036.htm"
   },
@@ -1223,9 +1227,10 @@
    "title": "学校部活動等における生徒への人権侵害の防止及び改善に関する質問主意書",
    "submitter": "奥田 ふみよ",
    "member": "san-7025012",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-11-20",
    "forwarded": "2026-11-30",
+   "answered": "2026-12-04",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222037.htm"
   },
@@ -1400,6 +1405,110 @@
    "submitted": "2026-12-03",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222050.htm"
+  },
+  {
+   "id": "san-222-51",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 51,
+   "title": "別居中の公務員に対する単身赴任手当支給に関する質問主意書",
+   "submitter": "奥田 ふみよ",
+   "member": "san-7025012",
+   "status": "答弁待ち",
+   "submitted": "2026-12-04",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222051.htm"
+  },
+  {
+   "id": "san-222-52",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 52,
+   "title": "被災地支援の人員増強に向けたボランティア経験者の公費での雇用に関する質問主意書",
+   "submitter": "奥田 ふみよ",
+   "member": "san-7025012",
+   "status": "答弁待ち",
+   "submitted": "2026-12-04",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222052.htm"
+  },
+  {
+   "id": "san-222-53",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 53,
+   "title": "化学物質過敏症及びいわゆる香害への対策を求める地方議会の意見書に対する政府の対応に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-04",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222053.htm"
+  },
+  {
+   "id": "san-222-54",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 54,
+   "title": "化学物質過敏症の患者数の把握及びいわゆる香害に関する全国的な実態調査の実施に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-04",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222054.htm"
+  },
+  {
+   "id": "san-222-55",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 55,
+   "title": "化学物質過敏症の診断及び診療を行う医療機関の状況並びに患者の制度上の位置付けに関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-04",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222055.htm"
+  },
+  {
+   "id": "san-222-56",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 56,
+   "title": "学校におけるいわゆる香害の実態把握及び児童生徒への配慮に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-04",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222056.htm"
+  },
+  {
+   "id": "san-222-57",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 57,
+   "title": "教科書から放散される化学物質及び化学物質の放散が少ない対応本に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-04",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222057.htm"
+  },
+  {
+   "id": "san-222-58",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 58,
+   "title": "柔軟仕上げ剤等の家庭用品及び化粧品における香料の成分表示並びに「無香料」等の表示に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-04",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222058.htm"
   },
   {
    "id": "shu-221-1",

@@ -12,12 +12,52 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 102,
-  "結果待ち": 4,
-  "結果公示": 133
+  "意見募集中": 96,
+  "結果待ち": 17,
+  "結果公示": 136
  },
- "checked": "2026-12-04",
+ "checked": "2026-12-05",
  "items": [
+  {
+   "id": "665261201",
+   "title": "通訳案内士法施行規則の一部を改正する省令案に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=665261201&Mode=0",
+   "published": "2026-12-05",
+   "deadline": "2027-01-03",
+   "category": "観光",
+   "office": "観光庁国際観光部国際観光課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260284",
+   "title": "結核医療の基準の一部を改正する件（案）について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260284&Mode=0",
+   "published": "2026-12-05",
+   "deadline": "2027-01-04",
+   "category": "厚生",
+   "office": "厚生労働省健康・生活衛生局感染症対策部感染症対策課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "595320126",
+   "title": "「セキュア・ソフトウェア開発フレームワーク導入ガイダンス（案）」等に対する意見公募について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320126&Mode=0",
+   "published": "2026-12-04",
+   "deadline": "2027-01-17",
+   "category": "IT社会化推進",
+   "office": "経済産業省商務情報政策局サイバーセキュリティ課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "595320125",
+   "title": "「令和８年度「干しのり」「無糖の味付けのり」及び「のりの調製品（無糖の味付けのりを除く。）」の輸入割当てについて（案）」に対する意見公募について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320125&Mode=0",
+   "published": "2026-12-04",
+   "deadline": "2027-01-04",
+   "category": "外国為替、貿易",
+   "office": "経済産業省貿易経済安全保障局貿易管理部農水産室",
+   "status": "意見募集中"
+  },
   {
    "id": "495260281",
    "title": "「特定個人情報保護評価書（全項目評価書）（案）」に関する御意見の募集について",
@@ -26,6 +66,16 @@
    "deadline": "2027-01-04",
    "category": "厚生",
    "office": "厚生労働省健康・生活衛生局生活衛生課指導係",
+   "status": "意見募集中"
+  },
+  {
+   "id": "225026073",
+   "title": "「スタートアップ企業向け融資の持続的・安定的な発展に向けた考え方」（案）の公表について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026073&Mode=0",
+   "published": "2026-12-04",
+   "deadline": "2027-01-03",
+   "category": "金融、保険",
+   "office": "金融庁",
    "status": "意見募集中"
   },
   {
@@ -46,6 +96,26 @@
    "deadline": "2027-01-05",
    "category": "防衛",
    "office": "防衛省人事教育局人事計画・補任課 （",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261039",
+   "title": "「船員法第百四条第一項の規定により市町村が処理する事務に関する政令の一部を改正する政令案」に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261039&Mode=0",
+   "published": "2026-12-04",
+   "deadline": "2027-01-03",
+   "category": "海運",
+   "office": "国土交通省海事局船員政策課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261038",
+   "title": "「船員法関係手数料令及び地方公共団体の手数料の標準に関する政令の一部を改正する政令案」に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261038&Mode=0",
+   "published": "2026-12-04",
+   "deadline": "2027-01-03",
+   "category": "海運",
+   "office": "国土交通省海事局船員政策課",
    "status": "意見募集中"
   },
   {
@@ -931,7 +1001,7 @@
    "deadline": "2026-12-04",
    "category": "産業一般",
    "office": "中小企業庁経営支援部経営支援課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "595320121",
@@ -941,7 +1011,7 @@
    "deadline": "2026-12-04",
    "category": "IT社会化推進",
    "office": "経済産業省 商務情報政策局 情報産業課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "550004444",
@@ -951,7 +1021,7 @@
    "deadline": "2026-12-04",
    "category": "国民生活の安全・安心の確保",
    "office": "農林水産省大臣官房新事業・食品産業部食品製造課基準認証室",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "550004443",
@@ -961,7 +1031,7 @@
    "deadline": "2026-12-04",
    "category": "国民生活の安全・安心の確保",
    "office": "農林水産省大臣官房新事業・食品産業部食品製造課基準認証室",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "550004438",
@@ -971,7 +1041,7 @@
    "deadline": "2026-12-04",
    "category": "水産業",
    "office": "水産庁漁政部加工流通課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "550004437",
@@ -981,7 +1051,7 @@
    "deadline": "2026-12-04",
    "category": "国民生活の安全・安心の確保",
    "office": "農林水産省大臣官房新事業・食品産業部食品製造課基準認証室",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "550004436",
@@ -991,7 +1061,7 @@
    "deadline": "2026-12-04",
    "category": "国民生活の安全・安心の確保",
    "office": "農林水産省大臣官房新事業・食品産業部食品製造課基準認証室",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "495260251",
@@ -1001,7 +1071,7 @@
    "deadline": "2026-12-04",
    "category": "厚生",
    "office": "厚生労働省健康・生活衛生局がん・疾病対策課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "170000251",
@@ -1011,7 +1081,7 @@
    "deadline": "2026-12-04",
    "category": "防衛",
    "office": "防衛省人事教育局人材育成課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "155261035",
@@ -1051,7 +1121,7 @@
    "deadline": "2026-12-04",
    "category": "社会福祉",
    "office": "厚生労働省老健局高齢者支援課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "395085002",
@@ -1061,7 +1131,7 @@
    "deadline": "2026-12-04",
    "category": "国家公務員",
    "office": "財務省主計局給与共済課給与第５係",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "195260077",
@@ -1071,7 +1141,7 @@
    "deadline": "2026-12-04",
    "category": "環境保全",
    "office": "環境省環境再生・資源循環局",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "195260076",
@@ -1081,7 +1151,7 @@
    "deadline": "2026-12-04",
    "category": "環境保全",
    "office": "環境省大臣官房環境経済課（製品対策・グリーン契約推進係）",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "155260728",
@@ -1699,6 +1769,20 @@
    "status": "結果公示"
   },
   {
+   "id": "095260870",
+   "title": "都市再生基本方針（一部変更案）",
+   "result_title": "都市再生基本方針（一部変更案）に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=095260870&Mode=1",
+   "result_date": "2026-12-04",
+   "published": "2026-09-17",
+   "deadline": "2026-09-30",
+   "category": "地方分権改革等",
+   "office": "内閣府地方創生推進事務局　都市再生担当",
+   "opinions": 20,
+   "promulgated": "2026-12-04",
+   "status": "結果公示"
+  },
+  {
    "id": "620340007",
    "title": "「電気事業法施行規則等の一部を改正する省令案等に対する意見公募」の結果について",
    "result_title": "「電気事業法施行規則等の一部を改正する省令案等に対する意見公募」の結果について",
@@ -2269,6 +2353,20 @@
    "status": "結果公示"
   },
   {
+   "id": "155261031",
+   "title": "先進船舶の導入等の促進に関する基本方針の一部を改正する告示案に関する意見募集結果について",
+   "result_title": "先進船舶の導入等の促進に関する基本方針の一部を改正する告示案に関する意見募集結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155261031&Mode=1",
+   "result_date": "2026-12-04",
+   "published": "2026-08-13",
+   "deadline": "2026-09-14",
+   "category": "海運",
+   "office": "国土交通省海事局船舶産業課",
+   "opinions": 7,
+   "promulgated": "2026-12-01",
+   "status": "結果公示"
+  },
+  {
    "id": "185001504",
    "title": "ICT を活用した「生活者としての外国人」のための日本語学習サイト運用保守等業務に関するパブリックメント（意見公募手続）の結果について",
    "result_title": "ICT を活用した「生活者としての外国人」のための日本語学習サイト運用保守等業務に関するパブリックメント（意見公募手続）の結果について",
@@ -2486,6 +2584,20 @@
    "office": "農林水産省農村振興局農村政策部地域振興課",
    "opinions": 0,
    "promulgated": "2026-11-02",
+   "status": "結果公示"
+  },
+  {
+   "id": "495260280",
+   "title": "「医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第四十九条第一項の規定に基づき厚生労働大臣の指定する医薬品の一部を改正する件（令和８年厚生労働省告示第405号）」について",
+   "result_title": "「医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第四十九条第一項の規定に基づき厚生労働大臣の指定する医薬品の一部を改正する件（令和８年厚生労働省告示第405号）」について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260280&Mode=1",
+   "result_date": "2026-12-04",
+   "published": "",
+   "deadline": "",
+   "category": "厚生",
+   "office": "厚生労働省医薬局医薬品審査管理課",
+   "opinions": 0,
+   "promulgated": "2026-12-04",
    "status": "結果公示"
   },
   {
