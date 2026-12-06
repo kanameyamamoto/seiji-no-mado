@@ -88,7 +88,7 @@
       "https://www.kantei.go.jp/jp/pages/sns_policy.html",
       "https://www.kantei.go.jp/jp/headline/kantei_sns.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "cas",
@@ -305,7 +305,7 @@
       "https://www.cas.go.jp/",
       "https://www.cas.go.jp/socialmedia/index.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "clb",
@@ -316,7 +316,7 @@
      "sources": [
       "https://www.clb.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "jinji",
@@ -325,7 +325,7 @@
      "counts": {
       "X": 4,
       "YouTube": 6,
-      "Instagram": 4,
+      "Instagram": 5,
       "Threads": 2
      },
      "sns": {
@@ -383,6 +383,10 @@
         "url": "https://www.instagram.com/jinjiin.saiyo"
        },
        {
+        "id": "jinjiin_recruit",
+        "url": "https://www.instagram.com/jinjiin_recruit"
+       },
+       {
         "id": "dosanko_kokkakomuin",
         "url": "https://www.instagram.com/dosanko_kokkakomuin"
        },
@@ -408,7 +412,7 @@
       "https://www.jinji.go.jp/kouho_houdo/sns/twittericiran.html",
       "https://www.jinji.go.jp/kouho_houdo/sns/dougaiciran.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "cabinet-office",
@@ -568,7 +572,7 @@
       "https://www.cao.go.jp/",
       "https://www.cao.go.jp/about/list.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "kunaicho",
@@ -606,7 +610,7 @@
       "https://www.kunaicho.go.jp/kunaicho/socialmedia/socialmedia.html",
       "https://www.kunaicho.go.jp/info/heads-up-r7.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "jftc",
@@ -619,7 +623,7 @@
      "sources": [
       "https://www.jftc.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "npsc",
@@ -637,7 +641,7 @@
      "sources": [
       "https://www.npsc.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "npa",
@@ -659,7 +663,7 @@
      "sources": [
       "https://www.npa.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "ppc",
@@ -695,7 +699,7 @@
      "sources": [
       "https://www.ppc.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "jcrc",
@@ -708,7 +712,7 @@
      "sources": [
       "https://www.jcrc.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "fsa",
@@ -738,7 +742,7 @@
       "https://www.fsa.go.jp/",
       "https://www.fsa.go.jp/receipt/toushisagi_koukoku/shuhou.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "caa",
@@ -803,7 +807,7 @@
       "https://www.caa.go.jp/socialmedia_guideline/twitter/",
       "https://www.caa.go.jp/socialmedia_guideline/facebook/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "cfa",
@@ -816,7 +820,7 @@
      "sources": [
       "https://www.cfa.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "digital-agency",
@@ -878,7 +882,7 @@
       "https://www.digital.go.jp/",
       "https://www.digital.go.jp/social-media-policy"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "reconstruction-agency",
@@ -918,7 +922,7 @@
       "https://www.reconstruction.go.jp/",
       "https://www.reconstruction.go.jp/sns/20161101_SNS-Management-Policy.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "disaster-management-agency",
@@ -993,7 +997,7 @@
       "https://www.bousai.go.jp/",
       "https://www.bousai.go.jp/kouhou/sns/sns.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "mic",
@@ -1284,7 +1288,7 @@
       "https://www.soumu.go.jp/",
       "https://www.soumu.go.jp/sns/index.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "kouchoi",
@@ -1305,7 +1309,7 @@
      "sources": [
       "https://www.soumu.go.jp/kouchoi/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "fdma",
@@ -1340,7 +1344,7 @@
      "sources": [
       "https://www.fdma.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "moj",
@@ -1385,7 +1389,7 @@
       "https://www.moj.go.jp/",
       "https://www.moj.go.jp/hisho/kouhou/hisho06_00189.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "isa",
@@ -1427,7 +1431,7 @@
      "sources": [
       "https://www.moj.go.jp/isa/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "kouanshin",
@@ -1439,7 +1443,7 @@
      "sources": [
       "https://www.moj.go.jp/kouanshin/kouanshinsa_index.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "psia",
@@ -1460,7 +1464,7 @@
      "sources": [
       "https://www.moj.go.jp/psia/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "mofa",
@@ -1472,7 +1476,7 @@
      "sources": [
       "https://www.mofa.go.jp/mofaj/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "mof",
@@ -1582,7 +1586,7 @@
       "https://www.mof.go.jp/",
       "https://www.mof.go.jp/about_mof/social_media_account/index.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "nta",
@@ -1610,7 +1614,7 @@
      "sources": [
       "https://www.nta.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "mext",
@@ -1811,7 +1815,7 @@
       "https://www.mext.go.jp/",
       "https://www.mext.go.jp/social/index.htm"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "sports",
@@ -1846,7 +1850,7 @@
      "sources": [
       "https://www.mext.go.jp/sports/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "bunka",
@@ -1994,7 +1998,7 @@
       "https://www.bunka.go.jp/social_account/index.html",
       "https://www.bunka.go.jp/socialmedia_unyo/index.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "mhlw",
@@ -2760,7 +2764,7 @@
       "https://www.mhlw.go.jp/",
       "https://www.mhlw.go.jp/stf/SNSpage.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "churoi",
@@ -2772,7 +2776,7 @@
      "sources": [
       "https://www.mhlw.go.jp/churoi/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "maff",
@@ -2990,7 +2994,7 @@
       "https://www.maff.go.jp/",
       "https://www.maff.go.jp/j/pr/social_media/index.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "rinya",
@@ -3018,7 +3022,7 @@
      "sources": [
       "https://www.rinya.maff.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "jfa",
@@ -3046,7 +3050,7 @@
      "sources": [
       "https://www.jfa.maff.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "meti",
@@ -3392,7 +3396,7 @@
       "https://www.meti.go.jp/sns/sns_twitter.html",
       "https://www.meti.go.jp/sns/sns_facebook.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "enecho",
@@ -3404,7 +3408,7 @@
      "sources": [
       "https://www.enecho.meti.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "jpo",
@@ -3503,7 +3507,7 @@
       "https://www.jpo.go.jp/",
       "https://www.jpo.go.jp/toppage/sns/index.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "chusho",
@@ -3524,7 +3528,7 @@
      "sources": [
       "https://www.chusho.meti.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "mlit",
@@ -3552,7 +3556,7 @@
      "sources": [
       "https://www.mlit.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "kankocho",
@@ -3604,7 +3608,7 @@
       "https://www.mlit.go.jp/kankocho/",
       "https://www.mlit.go.jp/kankocho/socialmedia.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "jma",
@@ -3640,7 +3644,7 @@
      "sources": [
       "https://www.jma.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "jtsb",
@@ -3661,7 +3665,7 @@
      "sources": [
       "https://jtsb.mlit.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "kaiho",
@@ -3696,7 +3700,7 @@
      "sources": [
       "https://www.kaiho.mlit.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "env",
@@ -4031,7 +4035,7 @@
       "https://www.env.go.jp/info/sns/facebook.html",
       "https://www.env.go.jp/info/sns/twitter.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "nra",
@@ -4063,7 +4067,7 @@
      "sources": [
       "https://www.nra.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "mod",
@@ -4073,7 +4077,7 @@
      "counts": {
       "X": 4,
       "YouTube": 1,
-      "Instagram": 1,
+      "Instagram": 2,
       "Facebook": 1
      },
      "sns": {
@@ -4105,6 +4109,10 @@
        {
         "id": "modjapan",
         "url": "https://www.instagram.com/modjapan"
+       },
+       {
+        "id": "modjapan_en",
+        "url": "https://www.instagram.com/modjapan_en"
        }
       ],
       "Facebook": [
@@ -4118,7 +4126,7 @@
       "https://www.mod.go.jp/",
       "https://www.mod.go.jp/j/info/sns.html"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "atla",
@@ -4160,7 +4168,7 @@
      "sources": [
       "https://www.mod.go.jp/atla/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     }
    ]
   },
@@ -4193,7 +4201,7 @@
      "sources": [
       "https://www.shugiin.go.jp/internet/index.nsf/html/index.htm"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "sangiin",
@@ -4213,7 +4221,7 @@
      "sources": [
       "https://www.sangiin.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "ndl",
@@ -4287,7 +4295,7 @@
       "https://www.ndl.go.jp/",
       "https://www.ndl.go.jp/service/rssemag"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     }
    ]
   },
@@ -4334,7 +4342,7 @@
      "sources": [
       "https://www.courts.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     }
    ]
   },
@@ -4380,7 +4388,7 @@
      "sources": [
       "https://www.jbaudit.go.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "boj",
@@ -4426,7 +4434,7 @@
       "https://www.boj.or.jp/snspolicy.htm",
       "https://www.boj.or.jp/about/organization/notice/index.htm"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     }
    ]
   },
@@ -4513,7 +4521,7 @@
       "https://www.jimin.jp/",
       "https://www.jimin.jp/involved/sns/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "chudo",
@@ -4580,7 +4588,7 @@
      "sources": [
       "https://craj.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "ishin",
@@ -4626,7 +4634,7 @@
      "sources": [
       "https://o-ishin.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "dpfp",
@@ -4694,7 +4702,7 @@
       "https://new-kokumin.jp/",
       "https://new-kokumin.jp/support/sns"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "sanseito",
@@ -4771,7 +4779,7 @@
       "https://sanseito.jp/",
       "https://sanseito.jp/news/n3509/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "mirai",
@@ -5073,7 +5081,7 @@
      "sources": [
       "https://team-mir.ai/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "jcp",
@@ -5333,7 +5341,7 @@
      "sources": [
       "https://www.jcp.or.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "inochi",
@@ -5420,7 +5428,7 @@
      "sources": [
       "https://inochinoto.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "genzei",
@@ -5486,7 +5494,7 @@
       "https://www.komei.or.jp/content/team-rice/",
       "https://www.komei.or.jp/review/social/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "sdp",
@@ -5549,7 +5557,7 @@
      "sources": [
       "https://sdp.or.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "hoshu",
@@ -5584,7 +5592,7 @@
      "sources": [
       "https://hoshuto.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "drp",
@@ -5609,7 +5617,7 @@
      "sources": [
       "https://note.com/drp_japan2026"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "cdp",
@@ -5693,7 +5701,7 @@
       "https://cdp-japan.jp/about/sns-guideline",
       "https://cdp-japan.jp/info/sns"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "o0",
@@ -5714,7 +5722,7 @@
      "sources": [
       "https://honshitsu.org/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "o1",
@@ -5726,7 +5734,7 @@
       "https://www.syoha.jp/"
      ],
      "checked": "",
-     "unreachable": "2026-11-29"
+     "unreachable": "2026-12-06"
     },
     {
      "id": "o2",
@@ -5754,7 +5762,7 @@
      "sources": [
       "https://saiseinomichi-official.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "o3",
@@ -5789,7 +5797,7 @@
      "sources": [
       "https://www.nihonkaikaku.com/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "o4",
@@ -5801,7 +5809,7 @@
      "sources": [
       "https://nipponseishinkai.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "o5",
@@ -5847,7 +5855,7 @@
      "sources": [
       "https://mushozoku.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     },
     {
      "id": "o6",
@@ -5863,7 +5871,7 @@
      "party": "o7",
      "counts": {
       "X": 1,
-      "Facebook": 1
+      "Facebook": 2
      },
      "sns": {
       "X": [
@@ -5876,13 +5884,17 @@
        {
         "id": "tomin1st",
         "url": "https://www.facebook.com/tomin1st"
+       },
+       {
+        "id": "v2.11",
+        "url": "https://www.facebook.com/v2.11"
        }
       ]
      },
      "sources": [
       "https://tomin1st.jp/"
      ],
-     "checked": "2026-11-29"
+     "checked": "2026-12-06"
     }
    ]
   }
