@@ -12,12 +12,42 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 93,
-  "結果待ち": 20,
-  "結果公示": 136
+  "意見募集中": 94,
+  "結果待ち": 22,
+  "結果公示": 138
  },
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "items": [
+  {
+   "id": "235110037",
+   "title": "「乳及び乳製品の成分規格等に関する命令の一部を改正する内閣府令（案）」に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110037&Mode=0",
+   "published": "2026-12-07",
+   "deadline": "2027-01-12",
+   "category": "国民生活の安全・安心の確保",
+   "office": "消費者庁食品衛生基準審査課乳肉水産基準係",
+   "status": "意見募集中"
+  },
+  {
+   "id": "235110036",
+   "title": "サプリメント食品に係る規格基準の策定等に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235110036&Mode=0",
+   "published": "2026-12-07",
+   "deadline": "2027-01-12",
+   "category": "国民生活の安全・安心の確保",
+   "office": "消費者庁　食品衛生基準審査課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "235080089",
+   "title": "食品表示基準及び食品表示法第六条第八項に規定するアレルゲン、消費期限、食品を安全に摂取するために加熱を要するかどうかの別その他の食品を摂取する際の安全性に重要な影響を及ぼす事項等を定める内閣府令の一部を改正する内閣府令（案）に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=235080089&Mode=0",
+   "published": "2026-12-07",
+   "deadline": "2027-01-12",
+   "category": "国民生活の安全・安心の確保",
+   "office": "消費者庁食品表示課",
+   "status": "意見募集中"
+  },
   {
    "id": "665261201",
    "title": "通訳案内士法施行規則の一部を改正する省令案に関する意見募集について",
@@ -961,7 +991,7 @@
    "deadline": "2026-12-06",
    "category": "工業",
    "office": "経済産業省産業保安・安全グループ電力安全課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "495260255",
@@ -971,7 +1001,7 @@
    "deadline": "2026-12-06",
    "category": "厚生",
    "office": "厚生労働省健康・生活衛生局感染症対策部予防接種課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "495260253",
@@ -1201,6 +1231,20 @@
    "office": "国土交通省航空局安全部安全政策課乗員政策室",
    "opinions": 3,
    "promulgated": "2026-11-30",
+   "status": "結果公示"
+  },
+  {
+   "id": "050202607",
+   "title": "「平成２３年人事院公示第１８号の一部を改正する人事院公示案」及び「平成２６年人事院公示第２２号の一部を改正する人事院公示案」の概要に対するパブリックコメント（意見公募手続）の結果について",
+   "result_title": "「平成２３年人事院公示第１８号の一部を改正する人事院公示案」及び「平成２６年人事院公示第２２号の一部を改正する人事院公示案」の概要に対するパブリックコメント（意見公募手続）の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=050202607&Mode=1",
+   "result_date": "2026-12-07",
+   "published": "2026-10-20",
+   "deadline": "2026-11-18",
+   "category": "国家公務員",
+   "office": "人事院事務総局人材局企画課制度第一班",
+   "opinions": 9,
+   "promulgated": "2026-12-07",
    "status": "結果公示"
   },
   {
@@ -1602,6 +1646,20 @@
    "office": "厚生労働省社会・援護局地域福祉課",
    "opinions": 12,
    "promulgated": "2026-12-02",
+   "status": "結果公示"
+  },
+  {
+   "id": "155261233",
+   "title": "「航空機による爆発物等の輸送基準等を定める告示」及び関係通達の一部改正案に関する意見公募の結果について",
+   "result_title": "「航空機による爆発物等の輸送基準等を定める告示」及び関係通達の一部改正案に関する意見公募の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155261233&Mode=1",
+   "result_date": "2026-12-07",
+   "published": "2026-09-24",
+   "deadline": "2026-10-27",
+   "category": "航空",
+   "office": "国土交通省航空局安全部安全政策課",
+   "opinions": 5,
+   "promulgated": "2026-12-07",
    "status": "結果公示"
   },
   {
