@@ -12,15 +12,15 @@
   }
  ],
  "count": {
-  "衆議院": 2361,
+  "衆議院": 2363,
   "参議院": 1908
  },
  "count_by_status": {
   "答弁あり": 4151,
-  "答弁待ち": 118,
+  "答弁待ち": 120,
   "撤回": 0
  },
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "items": [
   {
    "id": "shu-222-1",
@@ -506,6 +506,7 @@
    "forwarded": "2026-11-30",
    "answered": "2026-12-04",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222027.htm",
+   "answer_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b222027.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222027.htm"
   },
   {
@@ -523,6 +524,7 @@
    "forwarded": "2026-11-30",
    "answered": "2026-12-04",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222028.htm",
+   "answer_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b222028.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222028.htm"
   },
   {
@@ -583,9 +585,10 @@
    "member": "shu-e8fcd618",
    "kaiha": "日本共産党",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-01",
-   "question_url": "",
+   "forwarded": "2026-12-07",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222032.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222032.htm"
   },
   {
@@ -692,6 +695,36 @@
    "submitted": "2026-12-04",
    "question_url": "",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222039.htm"
+  },
+  {
+   "id": "shu-222-40",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 40,
+   "title": "再生可能エネルギーの出力制御と火力発電の調整に関する質問主意書",
+   "submitter": "落合貴之",
+   "member": "shu-b7b92c95",
+   "kaiha": "中道",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-07",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222040.htm"
+  },
+  {
+   "id": "shu-222-41",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 41,
+   "title": "地方税の課税自主権と地方財政法第五条の四第四項等に関する質問主意書",
+   "submitter": "河村たかし",
+   "member": "shu-766114b0",
+   "kaiha": "無所属",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-07",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222041.htm"
   },
   {
    "id": "san-222-1",
@@ -1263,7 +1296,7 @@
    "submitted": "2026-11-20",
    "forwarded": "2026-11-30",
    "answered": "2026-12-04",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222036.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222036.htm"
   },
   {
@@ -1278,7 +1311,7 @@
    "submitted": "2026-11-20",
    "forwarded": "2026-11-30",
    "answered": "2026-12-04",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222037.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222037.htm"
   },
   {
@@ -1333,6 +1366,7 @@
    "member": "san-7025027",
    "status": "答弁待ち",
    "submitted": "2026-11-30",
+   "forwarded": "2026-12-07",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222041.htm"
   },
@@ -1346,6 +1380,7 @@
    "member": "san-7019003",
    "status": "答弁待ち",
    "submitted": "2026-12-01",
+   "forwarded": "2026-12-07",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222042.htm"
   },
@@ -1359,6 +1394,7 @@
    "member": "san-7022025",
    "status": "答弁待ち",
    "submitted": "2026-12-02",
+   "forwarded": "2026-12-07",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222043.htm"
   },
