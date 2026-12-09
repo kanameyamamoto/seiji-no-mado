@@ -2,13 +2,13 @@
  "criteria": "第220回国会（2026年1月召集）から後の国会に出された法律案のうち、審議中・継続審査・審議未了・撤回のものを、すべて載せる。成立したもの・否決されたものは「国会で決まったこと」に載せる。",
  "status_rule": "結果は衆議院「議案の一覧」の審議状況と「議案審議経過情報」から機械的に決める：衆議院または参議院の審議結果が「否決」→「衆議院で否決」「参議院で否決」、「閉会中審査」→「継続審査」（次の国会に持ち越し）、「未了」→「審議未了」（採決されないまま国会が終わった）、「撤回」→「撤回」、国会が開いている間のそのほかの状況→「審議中」。",
  "order": "国会（提出された回）の新しい順。同じ国会の中は 閣法→衆法→参法、提出番号の小さい順。",
- "count": 63,
+ "count": 67,
  "count_by_result": {
-  "審議中": 39,
+  "審議中": 43,
   "撤回": 4,
   "審議未了": 20
  },
- "checked": "2026-12-04",
+ "checked": "2026-12-09",
  "source": {
   "label": "衆議院 議案の一覧・議案審議経過情報",
   "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/menu.htm"
@@ -511,6 +511,32 @@
    ]
   },
   {
+   "id": "222-shuho-8",
+   "session": "第222回国会",
+   "category": "衆法",
+   "number": "衆法第8号",
+   "title": "公職選挙法の一部を改正する法律案",
+   "status": "衆議院で審議中",
+   "submitter": "衆議院議員",
+   "proposer": "森ようすけ君外二名",
+   "groups": [
+    "国民民主党・無所属クラブ"
+   ],
+   "submitted": "2026-12-08",
+   "shugiin": {},
+   "sangiin": {},
+   "source": {
+    "label": "衆議院 議案審議経過情報（第222回国会 衆法第8号）",
+    "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE391E.htm"
+   },
+   "outline": "",
+   "_keika_ok": true,
+   "result": "審議中",
+   "listed": [
+    "第222回国会"
+   ]
+  },
+  {
    "id": "222-sanho-1",
    "session": "第222回国会",
    "category": "参法",
@@ -718,6 +744,78 @@
    "source": {
     "label": "衆議院 議案審議経過情報（第222回国会 参法第9号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE3906.htm"
+   },
+   "outline": "",
+   "_keika_ok": true,
+   "result": "審議中",
+   "listed": [
+    "第222回国会"
+   ]
+  },
+  {
+   "id": "222-sanho-10",
+   "session": "第222回国会",
+   "category": "参法",
+   "number": "参法第10号",
+   "title": "特別児童扶養手当等の支給に関する法律の一部を改正する法律案",
+   "status": "参議院で審議中",
+   "submitter": "参議院議員",
+   "proposer": "石橋通宏君外十一名",
+   "groups": [],
+   "submitted": "2026-12-04",
+   "shugiin": {},
+   "sangiin": {},
+   "source": {
+    "label": "衆議院 議案審議経過情報（第222回国会 参法第10号）",
+    "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE3932.htm"
+   },
+   "outline": "",
+   "_keika_ok": true,
+   "result": "審議中",
+   "listed": [
+    "第222回国会"
+   ]
+  },
+  {
+   "id": "222-sanho-11",
+   "session": "第222回国会",
+   "category": "参法",
+   "number": "参法第11号",
+   "title": "児童扶養手当法の一部を改正する等の法律案",
+   "status": "参議院で審議中",
+   "submitter": "参議院議員",
+   "proposer": "山内佳菜子君外十名",
+   "groups": [],
+   "submitted": "2026-12-04",
+   "shugiin": {},
+   "sangiin": {},
+   "source": {
+    "label": "衆議院 議案審議経過情報（第222回国会 参法第11号）",
+    "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE394A.htm"
+   },
+   "outline": "",
+   "_keika_ok": true,
+   "result": "審議中",
+   "listed": [
+    "第222回国会"
+   ]
+  },
+  {
+   "id": "222-sanho-12",
+   "session": "第222回国会",
+   "category": "参法",
+   "number": "参法第12号",
+   "title": "国籍法の一部を改正する法律案",
+   "status": "参議院で審議中",
+   "submitter": "参議院議員",
+   "proposer": "神谷宗幣君外四名",
+   "groups": [],
+   "submitted": "2026-12-04",
+   "shugiin": {},
+   "sangiin": {},
+   "source": {
+    "label": "衆議院 議案審議経過情報（第222回国会 参法第12号）",
+    "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE3962.htm"
    },
    "outline": "",
    "_keika_ok": true,

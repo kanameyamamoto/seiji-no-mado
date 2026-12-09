@@ -12,12 +12,52 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 95,
-  "結果待ち": 24,
-  "結果公示": 144
+  "意見募集中": 96,
+  "結果待ち": 27,
+  "結果公示": 147
  },
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "items": [
+  {
+   "id": "495260292",
+   "title": "厚生労働大臣が定める介護支援専門員等に係る研修の基準及び介護保険法施行令第三十七条の十五第二項に規定する厚生労働大臣が定める基準の一部を改正する告示案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260292&Mode=0",
+   "published": "2026-12-08",
+   "deadline": "2027-01-07",
+   "category": "社会福祉",
+   "office": "厚生労働省老健局認知症施策・地域介護推進課（",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260291",
+   "title": "介護保険法施行規則等の一部を改正する省令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260291&Mode=0",
+   "published": "2026-12-08",
+   "deadline": "2027-01-07",
+   "category": "社会福祉",
+   "office": "厚生労働省老健局認知症施策・地域介護推進課（",
+   "status": "意見募集中"
+  },
+  {
+   "id": "225026074",
+   "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示」等の一部改正（案）の公表について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=225026074&Mode=0",
+   "published": "2026-12-08",
+   "deadline": "2027-01-08",
+   "category": "金融、保険",
+   "office": "金融庁",
+   "status": "意見募集中"
+  },
+  {
+   "id": "145210804",
+   "title": "放送システム委員会報告（案）に対する意見募集 －「放送システムに関する技術的条件」のうち「マイクロ波帯を使用する放送事業用無線局（STL/TTL/TSL）の高度化のための技術的条件」－",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210804&Mode=0",
+   "published": "2026-12-08",
+   "deadline": "2027-01-12",
+   "category": "電気通信",
+   "office": "総務省情報流通行政局放送技術課",
+   "status": "意見募集中"
+  },
   {
    "id": "495260289",
    "title": "食品衛生法施行規則に係る情報通信技術を活用した行政の推進等に関する省令案に関する御意見の募集について",
@@ -936,7 +976,7 @@
    "deadline": "2026-12-08",
    "category": "産業一般",
    "office": "経済産業省イノベーション・環境局研究開発課、大学連携推進室",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "495260250",
@@ -946,7 +986,7 @@
    "deadline": "2026-12-08",
    "category": "厚生",
    "office": "厚生労働省医政局研究開発政策課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "300080359",
@@ -956,7 +996,7 @@
    "deadline": "2026-12-08",
    "category": "民事",
    "office": "法務省民事局民事第一課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "225026068",
@@ -1224,6 +1264,20 @@
    "status": "結果待ち"
   },
   {
+   "id": "495260237",
+   "title": "健康保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令案",
+   "result_title": "健康保険法等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備に関する省令案に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260237&Mode=1",
+   "result_date": "2026-12-09",
+   "published": "2026-10-26",
+   "deadline": "2026-11-26",
+   "category": "社会保険",
+   "office": "厚生労働省保険局国民健康保険課",
+   "opinions": 9,
+   "promulgated": "2026-12-09",
+   "status": "結果公示"
+  },
+  {
    "id": "185001513",
    "title": "デジタルな形態を含む教科書の発行・採択等に関する指針の策定に向けて（素案）に関する意見募集（パブリックコメント）の結果について",
    "result_title": "デジタルな形態を含む教科書の発行・採択等に関する指針の策定に向けて（素案）に関する意見募集（パブリックコメント）の結果について",
@@ -1261,6 +1315,19 @@
    "office": "国土交通省航空局安全部安全政策課乗員政策室",
    "opinions": 3,
    "promulgated": "2026-11-30",
+   "status": "結果公示"
+  },
+  {
+   "id": "145210786",
+   "title": "郵便事業の安定的・持続的な運営を確保するための方策に関する意見募集の結果",
+   "result_title": "郵便事業の安定的・持続的な運営を確保するための方策に関する意見募集の結果",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210786&Mode=1",
+   "result_date": "2026-12-08",
+   "published": "2026-10-20",
+   "deadline": "2026-11-20",
+   "category": "郵務",
+   "office": "総務省情報流通行政局郵政行政部郵便課",
+   "opinions": 59,
    "status": "結果公示"
   },
   {
@@ -2630,6 +2697,19 @@
    "office": "国土交通省大臣官房会計課",
    "opinions": 1,
    "promulgated": "2026-11-25",
+   "status": "結果公示"
+  },
+  {
+   "id": "155260922",
+   "title": "「横浜市の路線バスの上限運賃変更認可申請」に関する意見募集結果について",
+   "result_title": "「横浜市の路線バスの上限運賃変更認可申請」に関する意見募集結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155260922&Mode=1",
+   "result_date": "2026-12-08",
+   "published": "2026-06-30",
+   "deadline": "2026-07-13",
+   "category": "陸運",
+   "office": "国土交通省 物流・自動車局 旅客課",
+   "opinions": 8,
    "status": "結果公示"
   },
   {

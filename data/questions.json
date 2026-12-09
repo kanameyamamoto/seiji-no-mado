@@ -13,14 +13,14 @@
  ],
  "count": {
   "衆議院": 2363,
-  "参議院": 1908
+  "参議院": 1909
  },
  "count_by_status": {
-  "答弁あり": 4151,
-  "答弁待ち": 120,
+  "答弁あり": 4157,
+  "答弁待ち": 115,
   "撤回": 0
  },
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "items": [
   {
    "id": "shu-222-1",
@@ -536,10 +536,11 @@
    "submitter": "河村たかし",
    "member": "shu-766114b0",
    "kaiha": "無所属",
-   "status": "答弁待ち",
-   "status_text": "内閣転送",
+   "status": "答弁あり",
+   "status_text": "答弁受理",
    "submitted": "2026-11-26",
    "forwarded": "2026-12-02",
+   "answered": "2026-12-08",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222029.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222029.htm"
   },
@@ -552,10 +553,11 @@
    "submitter": "早稲田ゆき",
    "member": "shu-7f523b74",
    "kaiha": "中道",
-   "status": "答弁待ち",
-   "status_text": "内閣転送",
+   "status": "答弁あり",
+   "status_text": "答弁受理",
    "submitted": "2026-11-27",
    "forwarded": "2026-12-02",
+   "answered": "2026-12-08",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222030.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222030.htm"
   },
@@ -568,10 +570,11 @@
    "submitter": "早稲田ゆき",
    "member": "shu-7f523b74",
    "kaiha": "中道",
-   "status": "答弁待ち",
-   "status_text": "内閣転送",
+   "status": "答弁あり",
+   "status_text": "答弁受理",
    "submitted": "2026-11-27",
    "forwarded": "2026-12-02",
+   "answered": "2026-12-08",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222031.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222031.htm"
   },
@@ -1267,6 +1270,7 @@
    "forwarded": "2026-11-25",
    "answered": "2026-12-01",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222034.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222034.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222034.htm"
   },
   {
@@ -1282,6 +1286,7 @@
    "forwarded": "2026-11-25",
    "answered": "2026-12-01",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222035.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222035.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222035.htm"
   },
   {
@@ -1322,9 +1327,10 @@
    "title": "米軍の航空機騒音規制措置の履行状況及び伊江島における夜間飛行と騒音対策に関する質問主意書",
    "submitter": "高良 沙哉",
    "member": "san-7025027",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-11-26",
    "forwarded": "2026-12-02",
+   "answered": "2026-12-08",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222038.htm"
   },
@@ -1336,9 +1342,10 @@
    "title": "「キーン・ソード二七」における伊江島での演習の実施内容等に関する質問主意書",
    "submitter": "高良 沙哉",
    "member": "san-7025027",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-11-26",
    "forwarded": "2026-12-02",
+   "answered": "2026-12-08",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222039.htm"
   },
@@ -1350,9 +1357,10 @@
    "title": "日米地位協定に基づく米軍人等の入国管理及び基地外居住者の把握に関する質問主意書",
    "submitter": "高良 沙哉",
    "member": "san-7025027",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-11-26",
    "forwarded": "2026-12-02",
+   "answered": "2026-12-08",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222040.htm"
   },
@@ -1592,6 +1600,19 @@
    "submitted": "2026-12-04",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222058.htm"
+  },
+  {
+   "id": "san-222-59",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 59,
+   "title": "日米共同統合演習における基地警備訓練に関する質問主意書",
+   "submitter": "石垣 のりこ",
+   "member": "san-7019003",
+   "status": "答弁待ち",
+   "submitted": "2026-12-08",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222059.htm"
   },
   {
    "id": "shu-221-1",
