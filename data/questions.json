@@ -13,14 +13,14 @@
  ],
  "count": {
   "衆議院": 2363,
-  "参議院": 1909
+  "参議院": 1918
  },
  "count_by_status": {
   "答弁あり": 4157,
-  "答弁待ち": 115,
+  "答弁待ち": 124,
   "撤回": 0
  },
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "items": [
   {
    "id": "shu-222-1",
@@ -542,6 +542,7 @@
    "forwarded": "2026-12-02",
    "answered": "2026-12-08",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222029.htm",
+   "answer_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b222029.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222029.htm"
   },
   {
@@ -559,6 +560,7 @@
    "forwarded": "2026-12-02",
    "answered": "2026-12-08",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222030.htm",
+   "answer_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b222030.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222030.htm"
   },
   {
@@ -576,6 +578,7 @@
    "forwarded": "2026-12-02",
    "answered": "2026-12-08",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222031.htm",
+   "answer_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b222031.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222031.htm"
   },
   {
@@ -604,9 +607,10 @@
    "member": "shu-e8fcd618",
    "kaiha": "日本共産党",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-03",
-   "question_url": "",
+   "forwarded": "2026-12-09",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222033.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222033.htm"
   },
   {
@@ -619,9 +623,10 @@
    "member": "shu-e8fcd618",
    "kaiha": "日本共産党",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-03",
-   "question_url": "",
+   "forwarded": "2026-12-09",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222034.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222034.htm"
   },
   {
@@ -634,9 +639,10 @@
    "member": "shu-babc0620",
    "kaiha": "無所属",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-03",
-   "question_url": "",
+   "forwarded": "2026-12-09",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222035.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222035.htm"
   },
   {
@@ -649,9 +655,10 @@
    "member": "shu-babc0620",
    "kaiha": "無所属",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-03",
-   "question_url": "",
+   "forwarded": "2026-12-09",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222036.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222036.htm"
   },
   {
@@ -664,9 +671,10 @@
    "member": "shu-babc0620",
    "kaiha": "無所属",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-04",
-   "question_url": "",
+   "forwarded": "2026-12-09",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222037.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222037.htm"
   },
   {
@@ -679,9 +687,10 @@
    "member": "shu-e8fcd618",
    "kaiha": "日本共産党",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-04",
-   "question_url": "",
+   "forwarded": "2026-12-09",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222038.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222038.htm"
   },
   {
@@ -694,9 +703,10 @@
    "member": "shu-56fb0e11",
    "kaiha": "中道",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-04",
-   "question_url": "",
+   "forwarded": "2026-12-09",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222039.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222039.htm"
   },
   {
@@ -1331,7 +1341,7 @@
    "submitted": "2026-11-26",
    "forwarded": "2026-12-02",
    "answered": "2026-12-08",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222038.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222038.htm"
   },
   {
@@ -1346,7 +1356,7 @@
    "submitted": "2026-11-26",
    "forwarded": "2026-12-02",
    "answered": "2026-12-08",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222039.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222039.htm"
   },
   {
@@ -1361,7 +1371,7 @@
    "submitted": "2026-11-26",
    "forwarded": "2026-12-02",
    "answered": "2026-12-08",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222040.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222040.htm"
   },
   {
@@ -1416,6 +1426,7 @@
    "member": "san-7007055",
    "status": "答弁待ち",
    "submitted": "2026-12-03",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222044.htm"
   },
@@ -1429,6 +1440,7 @@
    "member": "san-7007055",
    "status": "答弁待ち",
    "submitted": "2026-12-03",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222045.htm"
   },
@@ -1442,6 +1454,7 @@
    "member": "san-7007055",
    "status": "答弁待ち",
    "submitted": "2026-12-03",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222046.htm"
   },
@@ -1455,6 +1468,7 @@
    "member": "san-7007055",
    "status": "答弁待ち",
    "submitted": "2026-12-03",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222047.htm"
   },
@@ -1468,6 +1482,7 @@
    "member": "san-7007055",
    "status": "答弁待ち",
    "submitted": "2026-12-03",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222048.htm"
   },
@@ -1481,6 +1496,7 @@
    "member": "san-7025038",
    "status": "答弁待ち",
    "submitted": "2026-12-03",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222049.htm"
   },
@@ -1494,6 +1510,7 @@
    "member": "san-7025038",
    "status": "答弁待ち",
    "submitted": "2026-12-03",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222050.htm"
   },
@@ -1507,6 +1524,7 @@
    "member": "san-7025012",
    "status": "答弁待ち",
    "submitted": "2026-12-04",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222051.htm"
   },
@@ -1520,6 +1538,7 @@
    "member": "san-7025012",
    "status": "答弁待ち",
    "submitted": "2026-12-04",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222052.htm"
   },
@@ -1533,6 +1552,7 @@
    "member": "san-7022025",
    "status": "答弁待ち",
    "submitted": "2026-12-04",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222053.htm"
   },
@@ -1546,6 +1566,7 @@
    "member": "san-7022025",
    "status": "答弁待ち",
    "submitted": "2026-12-04",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222054.htm"
   },
@@ -1559,6 +1580,7 @@
    "member": "san-7022025",
    "status": "答弁待ち",
    "submitted": "2026-12-04",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222055.htm"
   },
@@ -1572,6 +1594,7 @@
    "member": "san-7022025",
    "status": "答弁待ち",
    "submitted": "2026-12-04",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222056.htm"
   },
@@ -1585,6 +1608,7 @@
    "member": "san-7022025",
    "status": "答弁待ち",
    "submitted": "2026-12-04",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222057.htm"
   },
@@ -1598,6 +1622,7 @@
    "member": "san-7022025",
    "status": "答弁待ち",
    "submitted": "2026-12-04",
+   "forwarded": "2026-12-09",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222058.htm"
   },
@@ -1613,6 +1638,123 @@
    "submitted": "2026-12-08",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222059.htm"
+  },
+  {
+   "id": "san-222-60",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 60,
+   "title": "原子力保険に関する質問主意書",
+   "submitter": "打越 さく良",
+   "member": "san-7019006",
+   "status": "答弁待ち",
+   "submitted": "2026-12-09",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222060.htm"
+  },
+  {
+   "id": "san-222-61",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 61,
+   "title": "がん治療に伴う副作用及び身体喪失に対処する医療用ウィッグ等の医療費控除に関する質問主意書",
+   "submitter": "塩村 あやか",
+   "member": "san-7019020",
+   "status": "答弁待ち",
+   "submitted": "2026-12-09",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222061.htm"
+  },
+  {
+   "id": "san-222-62",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 62,
+   "title": "各省大臣の権限の行使に係る行政文書の作成、変更及び施行並びに決裁手続の在り方に関する質問主意書",
+   "submitter": "森本 真治",
+   "member": "san-7013054",
+   "status": "答弁待ち",
+   "submitted": "2026-12-09",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222062.htm"
+  },
+  {
+   "id": "san-222-63",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 63,
+   "title": "在日ミャンマー人による政治的言論に対する侮辱罪の捜査に関する質問主意書",
+   "submitter": "石橋 通宏",
+   "member": "san-7010007",
+   "status": "答弁待ち",
+   "submitted": "2026-12-09",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222063.htm"
+  },
+  {
+   "id": "san-222-64",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 64,
+   "title": "自衛隊の階級、服制及び職種等の国際標準化に関する質問主意書",
+   "submitter": "福島 みずほ",
+   "member": "san-5998049",
+   "status": "答弁待ち",
+   "submitted": "2026-12-09",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222064.htm"
+  },
+  {
+   "id": "san-222-65",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 65,
+   "title": "防衛省陸上自衛隊中部方面総監部において使用されていたＵＳＢメモリへのコンピュータ・ウイルス感染事例に関する質問主意書",
+   "submitter": "福島 みずほ",
+   "member": "san-5998049",
+   "status": "答弁待ち",
+   "submitted": "2026-12-09",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222065.htm"
+  },
+  {
+   "id": "san-222-66",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 66,
+   "title": "令和八年四月一日に陸上自衛隊玖珠駐屯地内において実施された「宗教との関わり合いを持つものであることを否定し得ない」安全祈願祭に関する質問主意書",
+   "submitter": "福島 みずほ",
+   "member": "san-5998049",
+   "status": "答弁待ち",
+   "submitted": "2026-12-09",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222066.htm"
+  },
+  {
+   "id": "san-222-67",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 67,
+   "title": "非核三原則に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-09",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222067.htm"
+  },
+  {
+   "id": "san-222-68",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 68,
+   "title": "原子力潜水艦の保有と原子力基本法第二条の「平和の目的」の解釈に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-09",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222068.htm"
   },
   {
    "id": "shu-221-1",
