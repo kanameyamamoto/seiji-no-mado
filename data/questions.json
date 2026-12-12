@@ -13,14 +13,14 @@
  ],
  "count": {
   "衆議院": 2363,
-  "参議院": 1932
+  "参議院": 1941
  },
  "count_by_status": {
-  "答弁あり": 4157,
-  "答弁待ち": 138,
+  "答弁あり": 4160,
+  "答弁待ち": 144,
   "撤回": 0
  },
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "items": [
   {
    "id": "shu-222-1",
@@ -1312,6 +1312,7 @@
    "forwarded": "2026-11-30",
    "answered": "2026-12-04",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222036.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222036.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222036.htm"
   },
   {
@@ -1327,6 +1328,7 @@
    "forwarded": "2026-11-30",
    "answered": "2026-12-04",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222037.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222037.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222037.htm"
   },
   {
@@ -1382,9 +1384,10 @@
    "title": "沖縄県北部やんばる地域における米軍北部訓練場跡地の廃棄物等の調査及び回収に関する質問主意書",
    "submitter": "高良 沙哉",
    "member": "san-7025027",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-11-30",
    "forwarded": "2026-12-07",
+   "answered": "2026-12-11",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222041.htm"
   },
@@ -1396,9 +1399,10 @@
    "title": "ＣＥＶ補助金の申請受付終了に伴う購入者への影響と制度の運用に関する質問主意書",
    "submitter": "石垣 のりこ",
    "member": "san-7019003",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-01",
    "forwarded": "2026-12-07",
+   "answered": "2026-12-11",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222042.htm"
   },
@@ -1410,9 +1414,10 @@
    "title": "陸上自衛隊・現地情報隊による「個人ＢＳＤ報告書」に関する質問主意書",
    "submitter": "辻元 清美",
    "member": "san-7022025",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-02",
    "forwarded": "2026-12-07",
+   "answered": "2026-12-11",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222043.htm"
   },
@@ -1937,6 +1942,123 @@
    "submitted": "2026-12-10",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222082.htm"
+  },
+  {
+   "id": "san-222-83",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 83,
+   "title": "予測市場取引及び違法オンラインカジノに関する質問主意書",
+   "submitter": "小西 洋之",
+   "member": "san-7010024",
+   "status": "答弁待ち",
+   "submitted": "2026-12-11",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222083.htm"
+  },
+  {
+   "id": "san-222-84",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 84,
+   "title": "山形県遊佐町沖における洋上風力発電事業の立地、住民参加、騒音・水中音の評価及び公正な移行に向けた政策の見直しに関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-11",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222084.htm"
+  },
+  {
+   "id": "san-222-85",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 85,
+   "title": "陸上自衛隊・現地情報隊による「継続接触伺」に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-11",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222085.htm"
+  },
+  {
+   "id": "san-222-86",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 86,
+   "title": "陸上自衛隊中央情報隊現地情報隊長の階級及び氏名並びに自衛隊法の解釈に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-11",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222086.htm"
+  },
+  {
+   "id": "san-222-87",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 87,
+   "title": "Ｇ７首脳オンライン会議への高市早苗内閣総理大臣の欠席に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-11",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222087.htm"
+  },
+  {
+   "id": "san-222-88",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 88,
+   "title": "Ｇ７首脳オンライン会議に茂木敏充外務大臣が代理出席しなかったことに関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-11",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222088.htm"
+  },
+  {
+   "id": "san-222-89",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 89,
+   "title": "Ｇ７首脳オンライン会議の回線接続等の準備作業に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-11",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222089.htm"
+  },
+  {
+   "id": "san-222-90",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 90,
+   "title": "Ｇ７首脳オンライン会議の開催時刻と準備作業時間に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-11",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222090.htm"
+  },
+  {
+   "id": "san-222-91",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 91,
+   "title": "ＡＳＥＡＮ関連首脳会議に伴う晩餐会における高市内閣総理大臣の遅刻に関する質問主意書",
+   "submitter": "辻元 清美",
+   "member": "san-7022025",
+   "status": "答弁待ち",
+   "submitted": "2026-12-11",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222091.htm"
   },
   {
    "id": "shu-221-1",

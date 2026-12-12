@@ -12,12 +12,42 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 105,
-  "結果待ち": 35,
-  "結果公示": 158
+  "意見募集中": 110,
+  "結果待ち": 37,
+  "結果公示": 161
  },
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "items": [
+  {
+   "id": "300080361",
+   "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=300080361&Mode=0",
+   "published": "2026-12-12",
+   "deadline": "2027-01-12",
+   "category": "民事",
+   "office": "法務省民事局商事課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "620340108",
+   "title": "「電気事業法に基づく経済産業大臣の処分に係る審査基準等の一部を改正する訓令​（案）」に対する意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=620340108&Mode=0",
+   "published": "2026-12-11",
+   "deadline": "2027-01-10",
+   "category": "工業",
+   "office": "資源エネルギー庁電力・ガス事業部電力産業・市場室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "595320131",
+   "title": "発電用火力設備の技術基準の解釈の一部を改正する規程",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320131&Mode=0",
+   "published": "2026-12-11",
+   "deadline": "2027-01-09",
+   "category": "工業",
+   "office": "経済産業省　産業保安・安全グループ　電力安全課",
+   "status": "意見募集中"
+  },
   {
    "id": "595320130",
    "title": "経済連携協定に基づく特定原産地証明書の発給等に関する法律施行令の一部を改正する政令案に対する意見募集について",
@@ -39,6 +69,26 @@
    "status": "意見募集中"
   },
   {
+   "id": "495260301",
+   "title": "高齢者の医療の確保に関する法律による保険者の前期高齢者交付金等の額の算定等に関する省令の一部を改正する省令案に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260301&Mode=0",
+   "published": "2026-12-11",
+   "deadline": "2027-01-11",
+   "category": "社会保険",
+   "office": "厚生労働省保険局高齢者医療課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260299",
+   "title": "指定登録施設介護支援等の事業の人員及び運営並びに指定登録施設介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準（仮称）案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260299&Mode=0",
+   "published": "2026-12-11",
+   "deadline": "2027-01-10",
+   "category": "社会福祉",
+   "office": "厚生労働省老健局認知症施策・地域介護推進課",
+   "status": "意見募集中"
+  },
+  {
    "id": "495260298",
    "title": "生活保護システム及びレセプト管理システムに関して厚生労働大臣が定める機能要件の標準の細目並びに実装区分及び適合基準日並びに帳票要件の標準の細目並びに実装区分及び適合基準日その他書面の出力に際し必要な事項の一部を改正する件について",
    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260298&Mode=0",
@@ -49,6 +99,16 @@
    "status": "意見募集中"
   },
   {
+   "id": "495260288",
+   "title": "指定居宅サービス等の事業の人員、設備及び運営に関する基準等の一部を改正する省令案に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260288&Mode=0",
+   "published": "2026-12-11",
+   "deadline": "2027-01-10",
+   "category": "社会福祉",
+   "office": "厚生労働省老健局老人保健課",
+   "status": "意見募集中"
+  },
+  {
    "id": "185001518",
    "title": "学校教育法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令案に対する意見募集について",
    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001518&Mode=0",
@@ -56,6 +116,16 @@
    "deadline": "2027-01-11",
    "category": "教育",
    "office": "文部科学省初等中等教育局教科書課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155260942",
+   "title": "道路運送車両法施行規則の一部を改正する省令案に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260942&Mode=0",
+   "published": "2026-12-11",
+   "deadline": "2027-01-11",
+   "category": "陸運",
+   "office": "国土交通省　物流・自動車局　自動車整備課",
    "status": "意見募集中"
   },
   {
@@ -686,7 +756,7 @@
    "deadline": "2026-12-11",
    "category": "貨物運送",
    "office": "国土交通省物流・自動車局物流政策課　パブリックコメント担当",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "155260937",
@@ -696,7 +766,7 @@
    "deadline": "2026-12-11",
    "category": "貨物運送",
    "office": "国土交通省物流・自動車局貨物流通事業課　意見募集担当",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "145210797",
@@ -1486,6 +1556,20 @@
    "category": "教育",
    "office": "文部科学省初等中等教育局教科書課",
    "opinions": 6487,
+   "status": "結果公示"
+  },
+  {
+   "id": "495260235",
+   "title": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令案",
+   "result_title": "労働者災害補償保険法等の一部を改正する法律の施行に伴う関係政令の整備に関する政令案に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260235&Mode=1",
+   "result_date": "2026-12-11",
+   "published": "2026-10-22",
+   "deadline": "2026-11-23",
+   "category": "労働",
+   "office": "労働基準局労災管理課",
+   "opinions": 8,
+   "promulgated": "2026-12-11",
    "status": "結果公示"
   },
   {
@@ -3050,6 +3134,19 @@
    "status": "結果公示"
   },
   {
+   "id": "495230481",
+   "title": "「ICH E2D（R1）承認後の安全性情報：個別症例安全性報告の取扱い及び報告のための定義と基準（案）」に関する御意見の募集の結果について",
+   "result_title": "「ICH E2D（R1）承認後の安全性情報：個別症例安全性報告の取扱い及び報告のための定義と基準（案）」に関する御意見の募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495230481&Mode=1",
+   "result_date": "2026-12-11",
+   "published": "2024-04-01",
+   "deadline": "2024-06-14",
+   "category": "厚生",
+   "office": "厚生労働省医薬局医薬安全対策課",
+   "opinions": 40,
+   "status": "結果公示"
+  },
+  {
    "id": "495220424",
    "title": "「ICH M13A 即放性経口固形製剤の生物学的同等性（案）」に関する御意見の募集の結果について",
    "result_title": "「ICH M13A 即放性経口固形製剤の生物学的同等性（案）」に関する御意見の募集の結果について",
@@ -3117,6 +3214,20 @@
    "office": "厚生労働省保険局国民健康保険課",
    "opinions": 0,
    "promulgated": "2026-12-09",
+   "status": "結果公示"
+  },
+  {
+   "id": "495260293",
+   "title": "「租税特別措置法施行令第二十六条の二十七の三第二項の規定に基づき厚生労働大臣が定める一般用医薬品等の一部を改正する件」の改正に際し、意見公募手続を実施しなかった理由について",
+   "result_title": "「租税特別措置法施行令第二十六条の二十七の三第二項の規定に基づき厚生労働大臣が定める一般用医薬品等の一部を改正する件」の改正に際し、意見公募手続を実施しなかった理由について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260293&Mode=1",
+   "result_date": "2026-12-11",
+   "published": "",
+   "deadline": "",
+   "category": "厚生",
+   "office": "厚生労働省医政局医薬産業振興企画課",
+   "opinions": 0,
+   "promulgated": "2026-12-11",
    "status": "結果公示"
   },
   {
