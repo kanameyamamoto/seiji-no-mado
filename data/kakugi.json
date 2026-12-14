@@ -8,11 +8,19 @@
   }
  ],
  "count": {
-  "meetings": 254,
+  "meetings": 255,
   "items": 3498
  },
- "checked": "2026-12-11",
+ "checked": "2026-12-14",
  "meetings": [
+  {
+   "id": "2026121102",
+   "date": "2026-12-11",
+   "kind": "持ち回り",
+   "title": "令和8年12月11日（金）持ち回り閣議案件",
+   "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026121102.html",
+   "items": []
+  },
   {
    "id": "2026121101",
    "date": "2026-12-11",

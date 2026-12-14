@@ -16,11 +16,11 @@
   "参議院": 1941
  },
  "count_by_status": {
-  "答弁あり": 4160,
-  "答弁待ち": 144,
+  "答弁あり": 4161,
+  "答弁待ち": 143,
   "撤回": 0
  },
- "checked": "2026-12-12",
+ "checked": "2026-12-14",
  "items": [
   {
    "id": "shu-222-1",
@@ -590,11 +590,13 @@
    "submitter": "辰巳孝太郎",
    "member": "shu-e8fcd618",
    "kaiha": "日本共産党",
-   "status": "答弁待ち",
-   "status_text": "内閣転送",
+   "status": "答弁あり",
+   "status_text": "答弁受理",
    "submitted": "2026-12-01",
    "forwarded": "2026-12-07",
+   "answered": "2026-12-11",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222032.htm",
+   "answer_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/b222032.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222032.htm"
   },
   {
@@ -721,7 +723,7 @@
    "status": "答弁待ち",
    "status_text": "質問受理",
    "submitted": "2026-12-07",
-   "question_url": "",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222040.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222040.htm"
   },
   {
@@ -736,7 +738,7 @@
    "status": "答弁待ち",
    "status_text": "質問受理",
    "submitted": "2026-12-07",
-   "question_url": "",
+   "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222041.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222041.htm"
   },
   {

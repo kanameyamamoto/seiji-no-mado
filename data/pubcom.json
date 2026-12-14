@@ -12,12 +12,42 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 100,
-  "結果待ち": 47,
-  "結果公示": 161
+  "意見募集中": 97,
+  "結果待ち": 53,
+  "結果公示": 165
  },
- "checked": "2026-12-13",
+ "checked": "2026-12-14",
  "items": [
+  {
+   "id": "550004450",
+   "title": "「農林水産省が優先的にリスク管理を行うべき有害微生物のリスト（案）」及び「食品の安全性に関する有害微生物のサーベイランス・モニタリング中期計画（令和９年度～令和13年度）（案）」についての意見・情報の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004450&Mode=0",
+   "published": "2026-12-14",
+   "deadline": "2027-01-13",
+   "category": "農業",
+   "office": "農林水産省消費・安全局食品安全政策課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260303",
+   "title": "厚生労働大臣が定める手数料の額の一部を改正する告示案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260303&Mode=0",
+   "published": "2026-12-14",
+   "deadline": "2027-01-16",
+   "category": "労働",
+   "office": "厚生労働省人材開発統括官付能力評価担当参事官室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260302",
+   "title": "職業能力開発促進法施行規則及び職業能力開発促進法第四十七条第一項に規定する指定試験機関の指定に関する省令の一部を改正する省令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260302&Mode=0",
+   "published": "2026-12-14",
+   "deadline": "2027-01-16",
+   "category": "労働",
+   "office": "厚生労働省人材開発統括官付能力評価担当参事官室",
+   "status": "意見募集中"
+  },
   {
    "id": "300080361",
    "title": "「譲渡担保契約及び所有権留保契約に関する法律及び譲渡担保契約及び所有権留保契約に関する法律の施行に伴う関係法律の整備等に関する法律の施行に伴う関係政令の整備等に関する政令案」に関する意見募集について",
@@ -1006,7 +1036,7 @@
    "deadline": "2026-12-13",
    "category": "社会福祉",
    "office": "厚生労働省老健局高齢者支援課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "225026069",
@@ -1016,7 +1046,7 @@
    "deadline": "2026-12-13",
    "category": "金融、保険",
    "office": "金融庁",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "195260075",
@@ -1026,7 +1056,7 @@
    "deadline": "2026-12-13",
    "category": "環境保全",
    "office": "環境省水・大気環境局モビリティ環境対策課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "155260938",
@@ -1036,7 +1066,7 @@
    "deadline": "2026-12-13",
    "category": "陸運",
    "office": "国土交通省物流・自動車局車両基準・国際課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "155260731",
@@ -1046,7 +1076,7 @@
    "deadline": "2026-12-13",
    "category": "建築、住宅",
    "office": "国土交通省住宅局安心居住推進課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "145210801",
@@ -1066,7 +1096,7 @@
    "deadline": "2026-12-13",
    "category": "刑事",
    "office": "法務省刑事局刑事法制管理官室",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "290610302",
@@ -1556,6 +1586,19 @@
    "category": "教育",
    "office": "文部科学省初等中等教育局教科書課",
    "opinions": 6487,
+   "status": "結果公示"
+  },
+  {
+   "id": "141000242",
+   "title": "令和９年度こども家庭科学研究に対する意見募集について＜結果＞",
+   "result_title": "令和９年度こども家庭科学研究に対する意見募集について＜結果＞",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=141000242&Mode=1",
+   "result_date": "2026-12-14",
+   "published": "2026-10-23",
+   "deadline": "2026-11-21",
+   "category": "厚生",
+   "office": "こども家庭庁成育局母子保健課",
+   "opinions": 14,
    "status": "結果公示"
   },
   {
@@ -3052,6 +3095,34 @@
    "status": "結果公示"
   },
   {
+   "id": "195260041",
+   "title": "「水質汚濁に係る農薬登録基準値（案）」",
+   "result_title": "「水質汚濁に係る農薬登録基準値（案）」に対する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260041&Mode=1",
+   "result_date": "2026-12-14",
+   "published": "2026-07-09",
+   "deadline": "2026-08-08",
+   "category": "環境保全",
+   "office": "環境省水・大気環境局環境管理課農薬環境管理室",
+   "opinions": 2,
+   "promulgated": "2026-12-14",
+   "status": "結果公示"
+  },
+  {
+   "id": "195260040",
+   "title": "「生活環境動植物の被害防止に係る農薬登録基準値（案）」",
+   "result_title": "「生活環境動植物の被害防止に係る農薬登録基準値（案）」に対する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260040&Mode=1",
+   "result_date": "2026-12-14",
+   "published": "2026-07-09",
+   "deadline": "2026-08-08",
+   "category": "環境保全",
+   "office": "環境省水・大気環境局環境管理課農薬環境管理室",
+   "opinions": 15,
+   "promulgated": "2026-12-14",
+   "status": "結果公示"
+  },
+  {
    "id": "155260002",
    "title": "国土交通省の所管する法令に係る情報通信技術を利用する方法による国の歳入等の納付に関する法律施行規則の一部を改正する省令案",
    "result_title": "国土交通省の所管する法令に係る情報通信技術を利用する方法による国の歳入等の納付に関する法律施行規則の一部を改正する省令案に関する意見募集の結果について",
@@ -3228,6 +3299,20 @@
    "office": "厚生労働省医政局医薬産業振興企画課",
    "opinions": 0,
    "promulgated": "2026-12-11",
+   "status": "結果公示"
+  },
+  {
+   "id": "495260282",
+   "title": "療担規則及び薬担規則並びに療担基準に基づき厚生労働大臣が定める掲示事項等の一部を改正する件",
+   "result_title": "療担規則及び薬担規則並びに療担基準に基づき厚生労働大臣が定める掲示事項等の一部を改正する件",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260282&Mode=1",
+   "result_date": "2026-12-14",
+   "published": "",
+   "deadline": "",
+   "category": "厚生",
+   "office": "厚生労働省保険局医療課",
+   "opinions": 0,
+   "promulgated": "2026-12-14",
    "status": "結果公示"
   },
   {
