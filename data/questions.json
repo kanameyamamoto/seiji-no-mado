@@ -12,15 +12,15 @@
   }
  ],
  "count": {
-  "衆議院": 2363,
+  "衆議院": 2364,
   "参議院": 1941
  },
  "count_by_status": {
   "答弁あり": 4161,
-  "答弁待ち": 143,
+  "答弁待ち": 144,
   "撤回": 0
  },
- "checked": "2026-12-14",
+ "checked": "2026-12-16",
  "items": [
   {
    "id": "shu-222-1",
@@ -721,8 +721,9 @@
    "member": "shu-b7b92c95",
    "kaiha": "中道",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-07",
+   "forwarded": "2026-12-14",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222040.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222040.htm"
   },
@@ -736,10 +737,26 @@
    "member": "shu-766114b0",
    "kaiha": "無所属",
    "status": "答弁待ち",
-   "status_text": "質問受理",
+   "status_text": "内閣転送",
    "submitted": "2026-12-07",
+   "forwarded": "2026-12-14",
    "question_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/a222041.htm",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222041.htm"
+  },
+  {
+   "id": "shu-222-42",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 42,
+   "title": "政府備蓄米の無償交付におけるこども食堂の対象者及び交付要件の見直しに関する再質問主意書",
+   "submitter": "早稲田ゆき",
+   "member": "shu-7f523b74",
+   "kaiha": "中道",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-14",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222042.htm"
   },
   {
    "id": "san-222-1",
@@ -1390,7 +1407,7 @@
    "submitted": "2026-11-30",
    "forwarded": "2026-12-07",
    "answered": "2026-12-11",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222041.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222041.htm"
   },
   {
@@ -1405,7 +1422,7 @@
    "submitted": "2026-12-01",
    "forwarded": "2026-12-07",
    "answered": "2026-12-11",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222042.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222042.htm"
   },
   {
@@ -1420,7 +1437,7 @@
    "submitted": "2026-12-02",
    "forwarded": "2026-12-07",
    "answered": "2026-12-11",
-   "question_url": "",
+   "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222043.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222043.htm"
   },
   {
@@ -1643,6 +1660,7 @@
    "member": "san-7019003",
    "status": "答弁待ち",
    "submitted": "2026-12-08",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222059.htm"
   },
@@ -1656,6 +1674,7 @@
    "member": "san-7019006",
    "status": "答弁待ち",
    "submitted": "2026-12-09",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222060.htm"
   },
@@ -1669,6 +1688,7 @@
    "member": "san-7019020",
    "status": "答弁待ち",
    "submitted": "2026-12-09",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222061.htm"
   },
@@ -1682,6 +1702,7 @@
    "member": "san-7013054",
    "status": "答弁待ち",
    "submitted": "2026-12-09",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222062.htm"
   },
@@ -1695,6 +1716,7 @@
    "member": "san-7010007",
    "status": "答弁待ち",
    "submitted": "2026-12-09",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222063.htm"
   },
@@ -1708,6 +1730,7 @@
    "member": "san-5998049",
    "status": "答弁待ち",
    "submitted": "2026-12-09",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222064.htm"
   },
@@ -1721,6 +1744,7 @@
    "member": "san-5998049",
    "status": "答弁待ち",
    "submitted": "2026-12-09",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222065.htm"
   },
@@ -1734,6 +1758,7 @@
    "member": "san-5998049",
    "status": "答弁待ち",
    "submitted": "2026-12-09",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222066.htm"
   },
@@ -1747,6 +1772,7 @@
    "member": "san-7022025",
    "status": "答弁待ち",
    "submitted": "2026-12-09",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222067.htm"
   },
@@ -1760,6 +1786,7 @@
    "member": "san-7022025",
    "status": "答弁待ち",
    "submitted": "2026-12-09",
+   "forwarded": "2026-12-14",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222068.htm"
   },

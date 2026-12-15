@@ -12,12 +12,102 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 97,
-  "結果待ち": 53,
-  "結果公示": 165
+  "意見募集中": 103,
+  "結果待ち": 58,
+  "結果公示": 169
  },
- "checked": "2026-12-14",
+ "checked": "2026-12-16",
  "items": [
+  {
+   "id": "640230107",
+   "title": "中小企業等経営強化法施行規則の一部を改正する省令（案）に対する意見募集",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=640230107&Mode=0",
+   "published": "2026-12-15",
+   "deadline": "2027-01-13",
+   "category": "産業一般",
+   "office": "中小企業庁経営支援部経営安定対策室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "595320132",
+   "title": "旧簡易ガスみなしガス小売事業者の指定旧供給地点の指定の解除（関東経済産業局所管分・令和8年11月報告分）に対する意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320132&Mode=0",
+   "published": "2026-12-15",
+   "deadline": "2027-01-15",
+   "category": "工業",
+   "office": "関東経済産業局資源エネルギー環境部ガス事業課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "550004451",
+   "title": "「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見・情報の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=550004451&Mode=0",
+   "published": "2026-12-15",
+   "deadline": "2027-01-13",
+   "category": "環境保全",
+   "office": "農林水産省消費・安全局農産安全管理課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "195260088",
+   "title": "「30by30ロードマップ中間評価（案）」に関する意見募集（パブリック・コメント）について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260088&Mode=0",
+   "published": "2026-12-15",
+   "deadline": "2027-01-14",
+   "category": "環境保全",
+   "office": "環境省自然環境局自然環境計画課地域ネイチャーポジティブ推進室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "195260087",
+   "title": "「農林水産大臣がその生産又は流通を所管する遺伝子組換え植物に係る第一種使用規程の承認の申請について」の一部改正案についての意見の募集（パブリック・コメント）について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260087&Mode=0",
+   "published": "2026-12-15",
+   "deadline": "2027-01-14",
+   "category": "環境保全",
+   "office": "環境省自然環境局野生生物課外来生物対策室（",
+   "status": "意見募集中"
+  },
+  {
+   "id": "185001519",
+   "title": "学校教育法施行規則及び高等学校通信教育規程の一部を改正する省令案並びに高等学校の通信教育の適正な実施及び運営の確保のための基本的な指針案に関するパブリック・コメント（意見公募手続）の実施について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001519&Mode=0",
+   "published": "2026-12-15",
+   "deadline": "2027-01-13",
+   "category": "教育",
+   "office": "文部科学省初等中等教育局高等学校振興課（",
+   "status": "意見募集中"
+  },
+  {
+   "id": "145210811",
+   "title": "住民基本台帳法施行令等の一部を改正する政令（案）に対する意見募集",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=145210811&Mode=0",
+   "published": "2026-12-15",
+   "deadline": "2027-01-18",
+   "category": "地方自治",
+   "office": "総務省自治行政局住民制度課（",
+   "status": "意見募集中"
+  },
+  {
+   "id": "595320134",
+   "title": "産業競争力・研究力中核大学群に関するワーキンググループとりまとめ（案）に対する意見公募",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320134&Mode=0",
+   "published": "2026-12-14",
+   "deadline": "2027-01-12",
+   "category": "産業一般",
+   "office": "経済産業省イノベーション・環境局イノベーション政策課大学連携推進室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "595320127",
+   "title": "「貨物の原産地又は船積地域に係る輸入の承認について」等の一部改正案（水産物等の申請電子化、みなみまぐろ漁獲証明制度の電子化に伴う改正等）に対する意見公募",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320127&Mode=0",
+   "published": "2026-12-14",
+   "deadline": "2027-01-16",
+   "category": "外国為替、貿易",
+   "office": "経済産業省貿易経済安全保障局貿易管理部貿易管理課",
+   "status": "意見募集中"
+  },
   {
    "id": "550004450",
    "title": "「農林水産省が優先的にリスク管理を行うべき有害微生物のリスト（案）」及び「食品の安全性に関する有害微生物のサーベイランス・モニタリング中期計画（令和９年度～令和13年度）（案）」についての意見・情報の募集について",
@@ -26,6 +116,16 @@
    "deadline": "2027-01-13",
    "category": "農業",
    "office": "農林水産省消費・安全局食品安全政策課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260305",
+   "title": "臓器の移植に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260305&Mode=0",
+   "published": "2026-12-14",
+   "deadline": "2027-01-13",
+   "category": "厚生",
+   "office": "厚生労働省健康・生活衛生局難病対策課移植医療対策推進室",
    "status": "意見募集中"
   },
   {
@@ -46,6 +146,16 @@
    "deadline": "2027-01-16",
    "category": "労働",
    "office": "厚生労働省人材開発統括官付能力評価担当参事官室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155260822",
+   "title": "秩父鉄道株式会社の鉄道事業の旅客運賃上限変更認可申請について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260822&Mode=0",
+   "published": "2026-12-14",
+   "deadline": "2026-12-29",
+   "category": "陸運",
+   "office": "国土交通省関東運輸局鉄道部監理課意見募集担当（",
    "status": "意見募集中"
   },
   {
@@ -566,7 +676,7 @@
    "deadline": "2026-12-14",
    "category": "地方分権改革等",
    "office": "内閣府地方創生推進事務局　都市再生担当",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "495260279",
@@ -576,7 +686,7 @@
    "deadline": "2026-12-14",
    "category": "社会保険",
    "office": "厚生労働省年金局事業管理課法令係",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "145210803",
@@ -966,7 +1076,7 @@
    "deadline": "2026-12-15",
    "category": "厚生",
    "office": "医政局医事課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "495260266",
@@ -996,7 +1106,7 @@
    "deadline": "2026-12-15",
    "category": "航空",
    "office": "国土交通省航空局安全部無人航空機安全課 意見募集担当",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "550004446",
@@ -1086,7 +1196,7 @@
    "deadline": "2026-12-14",
    "category": "地方自治",
    "office": "総務省自治財政局調整課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "300090078",
@@ -2169,6 +2279,20 @@
    "status": "結果公示"
   },
   {
+   "id": "145210777",
+   "title": "周波数再編アクションプラン（令和８年度版）の公表",
+   "result_title": "周波数再編アクションプラン（令和８年度版）の公表",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210777&Mode=1",
+   "result_date": "2026-12-14",
+   "published": "2026-09-19",
+   "deadline": "2026-10-23",
+   "category": "電気通信",
+   "office": "総務省総合通信基盤局電波部電波政策課共用係",
+   "opinions": 134,
+   "promulgated": "2026-12-14",
+   "status": "結果公示"
+  },
+  {
    "id": "145210775",
    "title": "電波有効利用委員会報告（案）に対する意見募集の結果",
    "result_title": "電波有効利用委員会報告（案）に対する意見募集の結果",
@@ -2220,6 +2344,20 @@
    "office": "特許庁審査業務部商標課商標国際分類室",
    "opinions": 7,
    "promulgated": "2026-12-11",
+   "status": "結果公示"
+  },
+  {
+   "id": "595320032",
+   "title": "「ガス事業法施行規則の一部を改正する省令（案）等に対する意見募集について」",
+   "result_title": "「ガス事業法施行規則の一部を改正する省令（案）等に対する意見募集について」に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595320032&Mode=1",
+   "result_date": "2026-12-14",
+   "published": "2026-09-18",
+   "deadline": "2026-10-19",
+   "category": "国民生活の安全・安心の確保",
+   "office": "経済産業省産業保安・安全グループ　ガス安全室",
+   "opinions": 6,
+   "promulgated": "2026-12-14",
    "status": "結果公示"
   },
   {
@@ -2780,6 +2918,20 @@
    "status": "結果公示"
   },
   {
+   "id": "550004399",
+   "title": "「飼料及び飼料添加物の成分規格等に関する省令の一部改正案についての意見・情報の募集」の結果について",
+   "result_title": "「飼料及び飼料添加物の成分規格等に関する省令の一部改正案についての意見・情報の募集」の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=550004399&Mode=1",
+   "result_date": "2026-12-15",
+   "published": "2026-08-28",
+   "deadline": "2026-09-26",
+   "category": "農業",
+   "office": "農林水産省消費・安全局畜水産安全管理課",
+   "opinions": 5,
+   "promulgated": "2026-12-15",
+   "status": "結果公示"
+  },
+  {
    "id": "495260166",
    "title": "「臓器のあっせん業の許可等について」の一部改正案",
    "result_title": "「臓器のあっせん業の許可等について」の一部改正案に関する意見募集の結果について",
@@ -3160,6 +3312,20 @@
    "category": "厚生",
    "office": "厚生労働省医薬局医療機器審査管理課",
    "opinions": 1,
+   "status": "結果公示"
+  },
+  {
+   "id": "195260015",
+   "title": "鳥獣の保護及び管理を図るための事業を実施するための基本的な指針の改正案に関する意見の募集（パブリック・コメント）の結果について",
+   "result_title": "鳥獣の保護及び管理を図るための事業を実施するための基本的な指針の改正案に関する意見の募集（パブリック・コメント）の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260015&Mode=1",
+   "result_date": "2026-12-14",
+   "published": "2026-06-09",
+   "deadline": "2026-07-09",
+   "category": "環境保全",
+   "office": "環境省自然環境局野生生物課鳥獣保護管理室",
+   "opinions": 975,
+   "promulgated": "2026-12-14",
    "status": "結果公示"
   },
   {
