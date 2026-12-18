@@ -12,15 +12,15 @@
   }
  ],
  "count": {
-  "衆議院": 2366,
-  "参議院": 1943
+  "衆議院": 2369,
+  "参議院": 1944
  },
  "count_by_status": {
   "答弁あり": 4183,
-  "答弁待ち": 126,
+  "答弁待ち": 130,
   "撤回": 0
  },
- "checked": "2026-12-17",
+ "checked": "2026-12-18",
  "items": [
   {
    "id": "shu-222-1",
@@ -801,6 +801,51 @@
    "submitted": "2026-12-16",
    "question_url": "",
    "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222044.htm"
+  },
+  {
+   "id": "shu-222-45",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 45,
+   "title": "低所得の共働き世帯における被用者社会保険の被扶養者認定基準の見直しに関する質問主意書",
+   "submitter": "小川淳也",
+   "member": "shu-36a76e13",
+   "kaiha": "中道",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-17",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222045.htm"
+  },
+  {
+   "id": "shu-222-46",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 46,
+   "title": "放課後等デイサービスの利用者負担上限月額の見直しに関する質問主意書",
+   "submitter": "小川淳也",
+   "member": "shu-36a76e13",
+   "kaiha": "中道",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-17",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222046.htm"
+  },
+  {
+   "id": "shu-222-47",
+   "house": "衆議院",
+   "session": "第222回国会",
+   "number": 47,
+   "title": "フリースクールを利用する児童生徒の実態把握及び経済的支援に関する質問主意書",
+   "submitter": "小川淳也",
+   "member": "shu-36a76e13",
+   "kaiha": "中道",
+   "status": "答弁待ち",
+   "status_text": "質問受理",
+   "submitted": "2026-12-17",
+   "question_url": "",
+   "detail_url": "https://www.shugiin.go.jp/internet/itdb_shitsumon.nsf/html/shitsumon/222047.htm"
   },
   {
    "id": "san-222-1",
@@ -2199,6 +2244,19 @@
    "submitted": "2026-12-16",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222093.htm"
+  },
+  {
+   "id": "san-222-94",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 94,
+   "title": "独立行政法人地域医療機能推進機構による船橋中央病院の移転用地取得における審議に関する再質問主意書",
+   "submitter": "仁比 聡平",
+   "member": "san-7004045",
+   "status": "答弁待ち",
+   "submitted": "2026-12-17",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222094.htm"
   },
   {
    "id": "shu-221-1",
