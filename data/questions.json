@@ -13,14 +13,14 @@
  ],
  "count": {
   "衆議院": 2369,
-  "参議院": 1944
+  "参議院": 1948
  },
  "count_by_status": {
-  "答弁あり": 4183,
-  "答弁待ち": 130,
+  "答弁あり": 4193,
+  "答弁待ち": 124,
   "撤回": 0
  },
- "checked": "2026-12-18",
+ "checked": "2026-12-19",
  "items": [
   {
    "id": "shu-222-1",
@@ -1500,6 +1500,7 @@
    "forwarded": "2026-12-07",
    "answered": "2026-12-11",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222041.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222041.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222041.htm"
   },
   {
@@ -1515,6 +1516,7 @@
    "forwarded": "2026-12-07",
    "answered": "2026-12-11",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222042.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222042.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222042.htm"
   },
   {
@@ -1530,6 +1532,7 @@
    "forwarded": "2026-12-07",
    "answered": "2026-12-11",
    "question_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/syuh/s222043.htm",
+   "answer_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/touh/t222043.htm",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222043.htm"
   },
   {
@@ -1765,9 +1768,10 @@
    "title": "日米共同統合演習における基地警備訓練に関する質問主意書",
    "submitter": "石垣 のりこ",
    "member": "san-7019003",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-08",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222059.htm"
   },
@@ -1779,9 +1783,10 @@
    "title": "原子力保険に関する質問主意書",
    "submitter": "打越 さく良",
    "member": "san-7019006",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-09",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222060.htm"
   },
@@ -1793,9 +1798,10 @@
    "title": "がん治療に伴う副作用及び身体喪失に対処する医療用ウィッグ等の医療費控除に関する質問主意書",
    "submitter": "塩村 あやか",
    "member": "san-7019020",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-09",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222061.htm"
   },
@@ -1807,9 +1813,10 @@
    "title": "各省大臣の権限の行使に係る行政文書の作成、変更及び施行並びに決裁手続の在り方に関する質問主意書",
    "submitter": "森本 真治",
    "member": "san-7013054",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-09",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222062.htm"
   },
@@ -1821,9 +1828,10 @@
    "title": "在日ミャンマー人による政治的言論に対する侮辱罪の捜査に関する質問主意書",
    "submitter": "石橋 通宏",
    "member": "san-7010007",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-09",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222063.htm"
   },
@@ -1835,9 +1843,10 @@
    "title": "自衛隊の階級、服制及び職種等の国際標準化に関する質問主意書",
    "submitter": "福島 みずほ",
    "member": "san-5998049",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-09",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222064.htm"
   },
@@ -1849,9 +1858,10 @@
    "title": "防衛省陸上自衛隊中部方面総監部において使用されていたＵＳＢメモリへのコンピュータ・ウイルス感染事例に関する質問主意書",
    "submitter": "福島 みずほ",
    "member": "san-5998049",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-09",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222065.htm"
   },
@@ -1863,9 +1873,10 @@
    "title": "令和八年四月一日に陸上自衛隊玖珠駐屯地内において実施された「宗教との関わり合いを持つものであることを否定し得ない」安全祈願祭に関する質問主意書",
    "submitter": "福島 みずほ",
    "member": "san-5998049",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-09",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222066.htm"
   },
@@ -1877,9 +1888,10 @@
    "title": "非核三原則に関する質問主意書",
    "submitter": "辻元 清美",
    "member": "san-7022025",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-09",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222067.htm"
   },
@@ -1891,9 +1903,10 @@
    "title": "原子力潜水艦の保有と原子力基本法第二条の「平和の目的」の解釈に関する質問主意書",
    "submitter": "辻元 清美",
    "member": "san-7022025",
-   "status": "答弁待ち",
+   "status": "答弁あり",
    "submitted": "2026-12-09",
    "forwarded": "2026-12-14",
+   "answered": "2026-12-18",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222068.htm"
   },
@@ -2257,6 +2270,58 @@
    "submitted": "2026-12-17",
    "question_url": "",
    "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222094.htm"
+  },
+  {
+   "id": "san-222-95",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 95,
+   "title": "高市内閣総理大臣と国家安全保障局長、防衛事務次官及び統合幕僚長との面会に関する質問主意書",
+   "submitter": "石垣 のりこ",
+   "member": "san-7019003",
+   "status": "答弁待ち",
+   "submitted": "2026-12-18",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222095.htm"
+  },
+  {
+   "id": "san-222-96",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 96,
+   "title": "自衛官死亡事案に係る虚偽報告及び文民統制に関する質問主意書",
+   "submitter": "石垣 のりこ",
+   "member": "san-7019003",
+   "status": "答弁待ち",
+   "submitted": "2026-12-18",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222096.htm"
+  },
+  {
+   "id": "san-222-97",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 97,
+   "title": "ガザ地区の医療従事者の拘束及び即時解放に向けた日本政府の対応に関する質問主意書",
+   "submitter": "伊勢崎 賢治",
+   "member": "san-7025008",
+   "status": "答弁待ち",
+   "submitted": "2026-12-18",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222097.htm"
+  },
+  {
+   "id": "san-222-98",
+   "house": "参議院",
+   "session": "第222回国会",
+   "number": 98,
+   "title": "飲食料品の消費税率引下げに伴う便乗値上げ情報消費者受付ウェブ窓口の設置及び収集情報の取扱いに関する質問主意書",
+   "submitter": "安藤 裕",
+   "member": "san-7025004",
+   "status": "答弁待ち",
+   "submitted": "2026-12-18",
+   "question_url": "",
+   "detail_url": "https://www.sangiin.go.jp/japanese/joho1/kousei/syuisyo/222/meisai/m222098.htm"
   },
   {
    "id": "shu-221-1",
