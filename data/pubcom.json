@@ -12,12 +12,52 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 108,
-  "結果待ち": 73,
-  "結果公示": 212
+  "意見募集中": 110,
+  "結果待ち": 75,
+  "結果公示": 214
  },
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "items": [
+  {
+   "id": "595320139",
+   "title": "特定ガス消費機器の設置工事の監督に関する法律施行規則の一部を改正する省令（案）に関する意見公募",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320139&Mode=0",
+   "published": "2026-12-21",
+   "deadline": "2027-01-25",
+   "category": "国民生活の安全・安心の確保",
+   "office": "経済産業省 大臣官房 産業保安・安全グループ ガス安全室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260311",
+   "title": "厚生年金保険の保険給付及び保険料の納付の特例等に関する法律施行規則の一部を改正する省令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260311&Mode=0",
+   "published": "2026-12-21",
+   "deadline": "2027-01-20",
+   "category": "社会保険",
+   "office": "厚生労働省年金局年金課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "195260091",
+   "title": "「ポリ塩化ビフェニル廃棄物の適正な処理の推進に関する特別措置法及び中間貯蔵・環境安全事業株式会社法の一部を改正する法律の一部の施行に伴う関係政令の整備等に関する政令案」に対する御意見の募集（パブリック・コメント）について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260091&Mode=0",
+   "published": "2026-12-21",
+   "deadline": "2027-01-21",
+   "category": "環境保全",
+   "office": "環境省環境再生・資源循環局",
+   "status": "意見募集中"
+  },
+  {
+   "id": "095260990",
+   "title": "科学技術・イノベーション創出の活性化に関する法律の一部を改正する法律の施行に伴う関係政令の整備に関する政令",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095260990&Mode=0",
+   "published": "2026-12-21",
+   "deadline": "2027-01-20",
+   "category": "産業一般",
+   "office": "内閣府 科学技術・イノベーション推進事務局",
+   "status": "意見募集中"
+  },
   {
    "id": "495260308",
    "title": "アレルギー疾患対策の推進に関する基本的な指針の一部を改正する件（案）に関する御意見の募集について",
@@ -1106,7 +1146,7 @@
    "deadline": "2026-12-20",
    "category": "IT社会化推進",
    "office": "経済産業省商務情報政策局情報経済課デジタル取引環境整備室",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "495260271",
@@ -1126,7 +1166,7 @@
    "deadline": "2026-12-20",
    "category": "環境保全",
    "office": "環境省水・大気環境局環境管理課環境汚染対策室",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "155260941",
@@ -2067,6 +2107,20 @@
    "office": "経済産業省大臣官房産業保安・安全グループ高圧ガス保安室",
    "opinions": 5,
    "promulgated": "2026-12-16",
+   "status": "結果公示"
+  },
+  {
+   "id": "595320044",
+   "title": "特定輸入事業者の輸入に係る特定製品関係報告規則等の一部を改正する省令案に対する意見公募の結果について",
+   "result_title": "特定輸入事業者の輸入に係る特定製品関係報告規則等の一部を改正する省令案に対する意見公募の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=595320044&Mode=1",
+   "result_date": "2026-12-21",
+   "published": "2026-10-26",
+   "deadline": "2026-11-24",
+   "category": "国民生活の安全・安心の確保",
+   "office": "経済産業省 大臣官房 産業保安・安全グループ 製品安全課",
+   "opinions": 5,
+   "promulgated": "2026-12-21",
    "status": "結果公示"
   },
   {
@@ -4016,6 +4070,20 @@
    "office": "農林水産省消費・安全局畜水産安全管理課",
    "opinions": 2,
    "promulgated": "2026-11-19",
+   "status": "結果公示"
+  },
+  {
+   "id": "860202609",
+   "title": "危険物の規制に関する規則の一部を改正する省令について",
+   "result_title": "危険物の規制に関する規則の一部を改正する省令について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=860202609&Mode=1",
+   "result_date": "2026-12-21",
+   "published": "",
+   "deadline": "",
+   "category": "消防",
+   "office": "総務省消防庁予防課危険物保安室(",
+   "opinions": 0,
+   "promulgated": "2026-12-21",
    "status": "結果公示"
   },
   {
