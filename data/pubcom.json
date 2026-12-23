@@ -12,12 +12,102 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 109,
-  "結果待ち": 79,
-  "結果公示": 221
+  "意見募集中": 119,
+  "結果待ち": 78,
+  "結果公示": 227
  },
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "items": [
+  {
+   "id": "495260314",
+   "title": "健康増進法施行規則の一部を改正する省令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260314&Mode=0",
+   "published": "2026-12-23",
+   "deadline": "2027-01-22",
+   "category": "厚生",
+   "office": "厚生労働省健康・生活衛生局健康課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "195260089",
+   "title": "「今後の自動車排出ガス総合対策の在り方について（答申）」案に関する意見募集（パブリック・コメント）について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=195260089&Mode=0",
+   "published": "2026-12-23",
+   "deadline": "2027-01-22",
+   "category": "環境保全",
+   "office": "環境省水・大気環境局モビリティ環境対策課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261011",
+   "title": "「旅客運送船舶運航事業者に対する行政処分等の基準について」の改正案に係る意見募集",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261011&Mode=0",
+   "published": "2026-12-23",
+   "deadline": "2027-01-22",
+   "category": "海運",
+   "office": "海事局安全政策課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155260943",
+   "title": "運行管理業務の一元化に係る通達改正案について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260943&Mode=0",
+   "published": "2026-12-23",
+   "deadline": "2027-01-21",
+   "category": "陸運",
+   "office": "国土交通省物流・自動車局安全政策課意見募集担当",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155260823",
+   "title": "伊勢鉄道株式会社の鉄道事業に係る旅客運賃上限変更認可申請に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260823&Mode=0",
+   "published": "2026-12-23",
+   "deadline": "2027-01-06",
+   "category": "陸運",
+   "office": "国土交通省中部運輸局鉄道部監理課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155260735",
+   "title": "特殊な許容応力度及び特殊な材料強度を定める件の一部を改正する告示案に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155260735&Mode=0",
+   "published": "2026-12-23",
+   "deadline": "2027-01-22",
+   "category": "建築、住宅",
+   "office": "国土交通省住宅局建築指導課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "141000253",
+   "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第二条各号に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令の一部を改正する内閣府令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000253&Mode=0",
+   "published": "2026-12-23",
+   "deadline": "2027-01-06",
+   "category": "社会福祉",
+   "office": "こども家庭庁成育局保育政策課企画法令係",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260315",
+   "title": "障害者の日常生活及び社会生活を総合的に支援するための法律施行規則等の一部を改正する命令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260315&Mode=0",
+   "published": "2026-12-22",
+   "deadline": "2027-01-20",
+   "category": "社会福祉",
+   "office": "厚生労働省社会・援護局障害保健福祉部障害福祉課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261040",
+   "title": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う国土交通省関係省令の整備に関する省令案について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261040&Mode=0",
+   "published": "2026-12-22",
+   "deadline": "2027-01-21",
+   "category": "海運",
+   "office": "国土交通省海事局安全政策課意見募集担当",
+   "status": "意見募集中"
+  },
   {
    "id": "145210810",
    "title": "「最終保障提供責務に係るユニバーサルサービス制度の運用に関するガイドライン」（案）に対する意見募集",
@@ -36,6 +126,16 @@
    "deadline": "2027-01-25",
    "category": "電気通信",
    "office": "総務省総合通信基盤局電気通信事業部",
+   "status": "意見募集中"
+  },
+  {
+   "id": "141000252",
+   "title": "「青少年インターネット環境整備法の在り方等に関する報告書」等に対する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=141000252&Mode=0",
+   "published": "2026-12-22",
+   "deadline": "2027-01-21",
+   "category": "国民生活の安全・安心の確保",
+   "office": "こども家庭庁成育局安全対策課",
    "status": "意見募集中"
   },
   {
@@ -1949,7 +2049,12 @@
    "deadline": "2026-12-04",
    "category": "環境保全",
    "office": "環境省環境再生・資源循環局",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "「廃棄物の処理及び清掃に関する法律施行規則の一部を改正する省令案」に対する御意見の募集（パブリック・コメント）の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=195260077&Mode=1",
+   "result_date": "2026-12-23",
+   "opinions": 79,
+   "promulgated": "2026-12-23"
   },
   {
    "id": "195260076",
@@ -2014,6 +2119,20 @@
    "status": "結果公示"
   },
   {
+   "id": "145210794",
+   "title": "行政書士法施行規則の一部を改正する省令（案）に対する意見募集の結果",
+   "result_title": "行政書士法施行規則の一部を改正する省令（案）に対する意見募集の結果",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210794&Mode=1",
+   "result_date": "2026-12-22",
+   "published": "2026-10-31",
+   "deadline": "2026-11-30",
+   "category": "地方自治",
+   "office": "総務省自治行政局行政課",
+   "opinions": 6,
+   "promulgated": "2026-12-22",
+   "status": "結果公示"
+  },
+  {
    "id": "595320119",
    "title": "経済産業省関係産業競争力強化法施行規則第二十九条第二項の規定に基づき認証紛争解決事業者が手続実施者に確認を求める事項の一部を改正する告示（案）",
    "result_title": "経済産業省関係産業競争力強化法施行規則第二十九条第二項の規定に基づき認証紛争解決事業者が手続実施者に確認を求める事項の一部を改正する告示（案）に対する意見募集の結果について",
@@ -2067,6 +2186,20 @@
    "office": "総務省総合通信基盤局電気通信事業部基盤整備促進課",
    "opinions": 10,
    "promulgated": "2026-12-15",
+   "status": "結果公示"
+  },
+  {
+   "id": "670000139",
+   "title": "港則法施行規則の危険物の種類を定める告示の一部を改正する告示案に関するパブリックコメントの募集結果について",
+   "result_title": "港則法施行規則の危険物の種類を定める告示の一部を改正する告示案に関するパブリックコメントの募集結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=670000139&Mode=1",
+   "result_date": "2026-12-22",
+   "published": "2026-10-29",
+   "deadline": "2026-11-28",
+   "category": "海運",
+   "office": "海上保安庁交通部航行安全課（０３－３５９１－６３６１）",
+   "opinions": 1,
+   "promulgated": "2026-12-22",
    "status": "結果公示"
   },
   {
@@ -2151,6 +2284,20 @@
    "office": "経済産業省 大臣官房 産業保安・安全グループ 製品安全課",
    "opinions": 5,
    "promulgated": "2026-12-21",
+   "status": "結果公示"
+  },
+  {
+   "id": "550004433",
+   "title": "「「漁協等向けの総合的な監督指針（信用事業及び共済事業のみに係るものを除く。）」の一部改正案についての意見・情報の募集」の結果について",
+   "result_title": "「「漁協等向けの総合的な監督指針（信用事業及び共済事業のみに係るものを除く。）」の一部改正案についての意見・情報の募集」の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=550004433&Mode=1",
+   "result_date": "2026-12-23",
+   "published": "2026-10-26",
+   "deadline": "2026-11-25",
+   "category": "水産業",
+   "office": "水産庁漁政部水産経営課",
+   "opinions": 9,
+   "promulgated": "2026-12-23",
    "status": "結果公示"
   },
   {
@@ -3582,6 +3729,20 @@
    "status": "結果公示"
   },
   {
+   "id": "235110034",
+   "title": "「食品衛生法施行規則の一部を改正する内閣府令（案）及び食品、添加物等の規格基準の一部を改正する告示（案）」（添加物の新規指定及び規格基準の改正）に関する御意見の募集の結果について",
+   "result_title": "「食品衛生法施行規則の一部を改正する内閣府令（案）及び食品、添加物等の規格基準の一部を改正する告示（案）」（添加物の新規指定及び規格基準の改正）に関する御意見の募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=235110034&Mode=1",
+   "result_date": "2026-12-23",
+   "published": "2026-09-01",
+   "deadline": "2026-10-01",
+   "category": "国民生活の安全・安心の確保",
+   "office": "消費者庁　食品衛生基準審査課",
+   "opinions": 9,
+   "promulgated": "2026-12-23",
+   "status": "結果公示"
+  },
+  {
    "id": "195260055",
    "title": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項等に規定する製品でＰＦＯＳ又はその塩等が使用されているものの容器、包装又は送り状に当該第一種特定化学物質による環境の汚染を防止するための措置等に関し表示すべき事項の一部を改正する件（案）に関する意見公募（パブリックコメント）について",
    "result_title": "化学物質の審査及び製造等の規制に関する法律施行令附則第四項の表ＰＦＯＳ又はその塩の項等に規定する製品でＰＦＯＳ又はその塩等が使用されているものの容器、包装又は送り状に当該第一種特定化学物質による環境の汚染を防止するための措置等に関し表示すべき事項の一部を改正する件（案）に関する意見公募（パブリックコメント）について",
@@ -4101,6 +4262,19 @@
    "office": "環境省自然環境局野生生物課鳥獣保護管理室",
    "opinions": 975,
    "promulgated": "2026-12-14",
+   "status": "結果公示"
+  },
+  {
+   "id": "495250490",
+   "title": "「「筋萎縮性側索硬化症に対する治療薬の臨床評価方法に関するガイドライン（案）」に関する御意見の募集について」に関する御意見募集結果について",
+   "result_title": "「「筋萎縮性側索硬化症に対する治療薬の臨床評価方法に関するガイドライン（案）」に関する御意見の募集について」に関する御意見募集結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495250490&Mode=1",
+   "result_date": "2026-12-23",
+   "published": "2026-04-01",
+   "deadline": "2026-06-30",
+   "category": "厚生",
+   "office": "厚生労働省医薬局医薬品審査管理課",
+   "opinions": 2,
    "status": "結果公示"
   },
   {
