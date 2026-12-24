@@ -2,167 +2,44 @@
  "criteria": "第220回国会（2026年1月召集）から後の国会に出された法律案のうち、審議中・継続審査・審議未了・撤回のものを、すべて載せる。成立したもの・否決されたものは「国会で決まったこと」に載せる。",
  "status_rule": "結果は衆議院「議案の一覧」の審議状況と「議案審議経過情報」から機械的に決める：衆議院または参議院の審議結果が「否決」→「衆議院で否決」「参議院で否決」、「閉会中審査」→「継続審査」（次の国会に持ち越し）、「未了」→「審議未了」（採決されないまま国会が終わった）、「撤回」→「撤回」、国会が開いている間のそのほかの状況→「審議中」。",
  "order": "国会（提出された回）の新しい順。同じ国会の中は 閣法→衆法→参法、提出番号の小さい順。",
- "count": 59,
+ "count": 56,
  "count_by_result": {
-  "審議中": 35,
-  "撤回": 4,
-  "審議未了": 20
+  "継続審査": 20,
+  "審議未了": 31,
+  "議決不要": 1,
+  "撤回": 4
  },
- "checked": "2026-12-18",
+ "checked": "2026-12-24",
  "source": {
   "label": "衆議院 議案の一覧・議案審議経過情報",
   "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/menu.htm"
  },
  "items": [
   {
-   "id": "222-kakuho-8",
-   "session": "第222回国会",
-   "category": "閣法",
-   "number": "閣法第8号",
-   "title": "公立学校の学校医、学校歯科医及び学校薬剤師の公務災害補償に関する法律の一部を改正する法律案",
-   "status": "参議院で審議中",
-   "submitter": "内閣",
-   "groups": [],
-   "submitted": "2026-10-09",
-   "shugiin": {
-    "committee": "文部科学",
-    "result": "可決",
-    "date": "2026-11-06"
-   },
-   "sangiin": {},
-   "votes": {
-    "for": [
-     "自由民主党・無所属の会",
-     "中道",
-     "日本維新の会",
-     "国民民主党・無所属クラブ",
-     "参政党",
-     "チームみらい",
-     "日本共産党",
-     "志士の会"
-    ],
-    "against": []
-   },
-   "source": {
-    "label": "衆議院 議案審議経過情報（第222回国会 閣法第8号）",
-    "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE34BA.htm"
-   },
-   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22209008.htm",
-   "_keika_ok": true,
-   "result": "審議中",
-   "listed": [
-    "第222回国会"
-   ]
-  },
-  {
-   "id": "222-shuho-3",
-   "session": "第222回国会",
-   "category": "衆法",
-   "number": "衆法第3号",
-   "title": "現行の衆議院選挙制度の見直しのための公職選挙法の一部を改正する等の法律案",
-   "status": "参議院で審議中",
-   "submitter": "衆議院議員",
-   "proposer": "加藤勝信君外十一名",
-   "groups": [
-    "自由民主党・無所属の会",
-    "日本維新の会",
-    "国民民主党・無所属クラブ"
-   ],
-   "submitted": "2026-11-12",
-   "shugiin": {
-    "committee": "政治改革に関する特別",
-    "result": "可決",
-    "date": "2026-12-01"
-   },
-   "sangiin": {},
-   "votes": {
-    "for": [
-     "自由民主党・無所属の会",
-     "日本維新の会",
-     "国民民主党・無所属クラブ"
-    ],
-    "against": [
-     "中道",
-     "参政党",
-     "チームみらい",
-     "日本共産党",
-     "志士の会"
-    ]
-   },
-   "source": {
-    "label": "衆議院 議案審議経過情報（第222回国会 衆法第3号）",
-    "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE378A.htm"
-   },
-   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22205003.htm",
-   "_keika_ok": true,
-   "result": "審議中",
-   "listed": [
-    "第222回国会"
-   ]
-  },
-  {
-   "id": "222-shuho-7",
-   "session": "第222回国会",
-   "category": "衆法",
-   "number": "衆法第7号",
-   "title": "スポーツ競技不正対策の推進に関する法律案",
-   "status": "参議院で審議中",
-   "submitter": "衆議院議員",
-   "proposer": "文部科学委員長",
-   "groups": [],
-   "submitted": "2026-12-01",
-   "shugiin": {
-    "committee": "審査省略",
-    "result": "可決",
-    "date": "2026-12-01"
-   },
-   "sangiin": {},
-   "votes": {
-    "for": [
-     "自由民主党・無所属の会",
-     "中道",
-     "日本維新の会",
-     "国民民主党・無所属クラブ",
-     "参政党",
-     "チームみらい",
-     "日本共産党",
-     "志士の会"
-    ],
-    "against": []
-   },
-   "source": {
-    "label": "衆議院 議案審議経過情報（第222回国会 衆法第7号）",
-    "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE390A.htm"
-   },
-   "outline": "",
-   "_keika_ok": true,
-   "result": "審議中",
-   "listed": [
-    "第222回国会"
-   ]
-  },
-  {
    "id": "222-shuho-8",
    "session": "第222回国会",
    "category": "衆法",
    "number": "衆法第8号",
    "title": "公職選挙法の一部を改正する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "森ようすけ君外二名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "submitted": "2026-12-08",
-   "shugiin": {},
+   "shugiin": {
+    "committee": "政治改革に関する特別",
+    "result": "閉会中審査"
+   },
    "sangiin": {},
    "source": {
     "label": "衆議院 議案審議経過情報（第222回国会 衆法第8号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE391E.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22205008.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第222回国会"
    ]
@@ -173,7 +50,7 @@
    "category": "参法",
    "number": "参法第1号",
    "title": "旧氏を通称として使用する機会の拡大を図るための措置等に関する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "神谷宗幣君外四名",
    "groups": [],
@@ -186,7 +63,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206001.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -214,7 +91,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206002.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "議決不要",
    "listed": [
     "第222回国会"
    ]
@@ -225,7 +102,7 @@
    "category": "参法",
    "number": "参法第4号",
    "title": "公職にある者の街頭演説に対する妨害の防止に関する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "神谷宗幣君外三名",
    "groups": [],
@@ -236,9 +113,9 @@
     "label": "衆議院 議案審議経過情報（第222回国会 参法第4号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE37A2.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206004.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -249,7 +126,7 @@
    "category": "参法",
    "number": "参法第5号",
    "title": "特別児童扶養手当等の支給に関する法律の一部を改正する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "小林さやか君外一名",
    "groups": [],
@@ -260,9 +137,9 @@
     "label": "衆議院 議案審議経過情報（第222回国会 参法第5号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE37BA.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206005.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -273,7 +150,7 @@
    "category": "参法",
    "number": "参法第6号",
    "title": "外国人土地法の定める外国人及び外国法人の土地に関する権利の制限を実施するために講ずべき措置に関する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "神谷宗幣君外三名",
    "groups": [],
@@ -284,9 +161,9 @@
     "label": "衆議院 議案審議経過情報（第222回国会 参法第6号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE37D2.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206006.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -297,7 +174,7 @@
    "category": "参法",
    "number": "参法第7号",
    "title": "公職選挙法の一部を改正する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "神谷宗幣君外三名",
    "groups": [],
@@ -308,9 +185,9 @@
     "label": "衆議院 議案審議経過情報（第222回国会 参法第7号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE37EA.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206007.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -321,20 +198,23 @@
    "category": "参法",
    "number": "参法第9号",
    "title": "政治資金規正法の一部を改正する法律案",
-   "status": "参議院で審議中",
+   "status": "参議院で閉会中審査",
    "submitter": "参議院議員",
    "proposer": "石川博崇君外二名",
    "groups": [],
    "submitted": "2026-11-25",
    "shugiin": {},
-   "sangiin": {},
+   "sangiin": {
+    "committee": "政治改革に関する特別",
+    "result": "閉会中審査"
+   },
    "source": {
     "label": "衆議院 議案審議経過情報（第222回国会 参法第9号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE3906.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206009.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第222回国会"
    ]
@@ -345,7 +225,7 @@
    "category": "参法",
    "number": "参法第10号",
    "title": "特別児童扶養手当等の支給に関する法律の一部を改正する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "石橋通宏君外十一名",
    "groups": [],
@@ -356,9 +236,9 @@
     "label": "衆議院 議案審議経過情報（第222回国会 参法第10号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE3932.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206010.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -369,7 +249,7 @@
    "category": "参法",
    "number": "参法第11号",
    "title": "児童扶養手当法の一部を改正する等の法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "山内佳菜子君外十名",
    "groups": [],
@@ -380,9 +260,9 @@
     "label": "衆議院 議案審議経過情報（第222回国会 参法第11号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE394A.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206011.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -393,7 +273,7 @@
    "category": "参法",
    "number": "参法第12号",
    "title": "国籍法の一部を改正する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "神谷宗幣君外四名",
    "groups": [],
@@ -404,9 +284,9 @@
     "label": "衆議院 議案審議経過情報（第222回国会 参法第12号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE3962.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206012.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -417,7 +297,7 @@
    "category": "参法",
    "number": "参法第13号",
    "title": "国による全ての水俣病の被害者の救済の実現に向けた給付金等の支給に係る制度の創設に関する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "三上えり君外九名",
    "groups": [],
@@ -428,9 +308,9 @@
     "label": "衆議院 議案審議経過情報（第222回国会 参法第13号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE398A.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206013.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -441,7 +321,7 @@
    "category": "参法",
    "number": "参法第14号",
    "title": "海洋鉱物資源開発等の推進に関する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "山田吉彦君",
    "groups": [],
@@ -452,9 +332,9 @@
     "label": "衆議院 議案審議経過情報（第222回国会 参法第14号）",
     "url": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/keika/1DE39A2.htm"
    },
-   "outline": "",
+   "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22206014.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -465,7 +345,7 @@
    "category": "参法",
    "number": "参法第15号",
    "title": "都道府県議会議員の選挙における比例代表選挙の導入等に関する法律案",
-   "status": "参議院で審議中",
+   "status": "未了",
    "submitter": "参議院議員",
    "proposer": "神谷宗幣君外三名",
    "groups": [],
@@ -478,7 +358,7 @@
    },
    "outline": "",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "審議未了",
    "listed": [
     "第222回国会"
    ]
@@ -489,7 +369,7 @@
    "category": "衆法",
    "number": "衆法第1号",
    "title": "政治資金規正法の一部を改正する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "落合貴之君外四名",
    "groups": [
@@ -497,7 +377,8 @@
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "政治改革に関する特別"
+    "committee": "政治改革に関する特別",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -506,7 +387,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105001.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -518,7 +399,7 @@
    "category": "衆法",
    "number": "衆法第2号",
    "title": "令和八年度における公債の発行の特例に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "伊佐進一君外二名",
    "groups": [
@@ -526,7 +407,8 @@
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "財務金融"
+    "committee": "財務金融",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -535,7 +417,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105002.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -547,14 +429,15 @@
    "category": "衆法",
    "number": "衆法第6号",
    "title": "障害者及びその家族に対する福祉、教育等に係る支援に関する施策の総合的な推進に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "森ようすけ君外二名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "文部科学"
+    "committee": "文部科学",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -563,7 +446,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105006.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -575,7 +458,7 @@
    "category": "衆法",
    "number": "衆法第7号",
    "title": "全ての国民が安心して医療を受けられる環境の整備を図るための高額療養費等の制度の在り方に係る措置に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "浜地雅一君外三名",
    "groups": [
@@ -584,7 +467,8 @@
     "日本共産党"
    ],
    "shugiin": {
-    "committee": "厚生労働"
+    "committee": "厚生労働",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -593,7 +477,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105007.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -605,7 +489,7 @@
    "category": "衆法",
    "number": "衆法第12号",
    "title": "政党等の政治資金の収入に関する制度の在り方に係る措置に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "長谷川淳二君外九名",
    "groups": [
@@ -613,7 +497,8 @@
     "日本維新の会"
    ],
    "shugiin": {
-    "committee": "政治改革に関する特別"
+    "committee": "政治改革に関する特別",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -622,7 +507,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105012.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -634,7 +519,7 @@
    "category": "衆法",
    "number": "衆法第14号",
    "title": "政治資金規正法の一部を改正する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "和田政宗君外三名",
    "groups": [
@@ -642,7 +527,8 @@
     "チームみらい"
    ],
    "shugiin": {
-    "committee": "政治改革に関する特別"
+    "committee": "政治改革に関する特別",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -651,7 +537,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105014.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -663,14 +549,15 @@
    "category": "衆法",
    "number": "衆法第16号",
    "title": "自動車税及び軽自動車税の税率の上乗せに係る特例の廃止に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "田中健君外二名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "総務"
+    "committee": "総務",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -679,7 +566,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105016.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -691,14 +578,15 @@
    "category": "衆法",
    "number": "衆法第17号",
    "title": "自動車重量税率の上乗せに係る特例の廃止に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "田中健君外二名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "財務金融"
+    "committee": "財務金融",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -707,7 +595,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105017.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -719,14 +607,15 @@
    "category": "衆法",
    "number": "衆法第19号",
    "title": "自動車盗難対策等の推進に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "橋本幹彦君外三名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "内閣"
+    "committee": "内閣",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -735,7 +624,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105019.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -747,14 +636,15 @@
    "category": "衆法",
    "number": "衆法第20号",
    "title": "盗難自動車等の処分の防止に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "西岡義高君外三名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "内閣"
+    "committee": "内閣",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -763,7 +653,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105020.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -775,14 +665,15 @@
    "category": "衆法",
    "number": "衆法第21号",
    "title": "組織的な犯罪の処罰及び犯罪収益の規制等に関する法律及び刑事訴訟法の一部を改正する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "河井昭成君外三名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "法務"
+    "committee": "法務",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -791,7 +682,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105021.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -803,14 +694,15 @@
    "category": "衆法",
    "number": "衆法第24号",
    "title": "特別市の設置に係る制度の整備の推進に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "西岡義高君外一名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "地域活性化・こども政策・デジタル社会形成に関する特別"
+    "committee": "地域活性化・こども政策・デジタル社会形成に関する特別",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -819,7 +711,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105024.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -916,14 +808,15 @@
    "category": "衆法",
    "number": "衆法第32号",
    "title": "受託中小企業振興法の一部を改正する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "鈴木義弘君外三名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "経済産業"
+    "committee": "経済産業",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -932,7 +825,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105032.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -944,14 +837,15 @@
    "category": "衆法",
    "number": "衆法第33号",
    "title": "ものづくり基盤技術振興基本法の一部を改正する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "鈴木義弘君外三名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "経済産業"
+    "committee": "経済産業",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -960,7 +854,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105033.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -972,14 +866,15 @@
    "category": "衆法",
    "number": "衆法第34号",
    "title": "新型コロナウイルス感染症対策検証委員会等の設置等に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "古川元久君外二名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "議院運営"
+    "committee": "議院運営",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -988,7 +883,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105034.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -1000,14 +895,15 @@
    "category": "衆法",
    "number": "衆法第35号",
    "title": "公職選挙法の一部を改正する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "古川元久君外三名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "政治改革に関する特別"
+    "committee": "政治改革に関する特別",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -1016,7 +912,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105035.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -1028,14 +924,15 @@
    "category": "衆法",
    "number": "衆法第36号",
    "title": "非居住住宅税及び超短期所有住宅等の譲渡に係る事業所得等の課税の特例の創設等に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "森ようすけ君外三名",
    "groups": [
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "国土交通"
+    "committee": "国土交通",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -1044,7 +941,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105036.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"
@@ -1056,7 +953,7 @@
    "category": "衆法",
    "number": "衆法第37号",
    "title": "自動車産業における脱炭素化の推進に関する法律案",
-   "status": "衆議院で審議中",
+   "status": "衆議院で閉会中審査",
    "submitter": "衆議院議員",
    "proposer": "山岡達丸君外十二名",
    "groups": [
@@ -1064,7 +961,8 @@
     "国民民主党・無所属クラブ"
    ],
    "shugiin": {
-    "committee": "経済産業"
+    "committee": "経済産業",
+    "result": "閉会中審査"
    },
    "sangiin": {},
    "source": {
@@ -1073,7 +971,7 @@
    },
    "outline": "https://www.shugiin.go.jp/internet/itdb_gian.nsf/html/gian/honbun/youkou/g22105037.htm",
    "_keika_ok": true,
-   "result": "審議中",
+   "result": "継続審査",
    "listed": [
     "第221回国会",
     "第222回国会"

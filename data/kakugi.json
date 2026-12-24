@@ -8,11 +8,26 @@
   }
  ],
  "count": {
-  "meetings": 259,
-  "items": 3609
+  "meetings": 260,
+  "items": 3610
  },
- "checked": "2026-12-22",
+ "checked": "2026-12-24",
  "meetings": [
+  {
+   "id": "2026122301",
+   "date": "2026-12-23",
+   "kind": "持ち回り",
+   "title": "令和8年12月23日（水）持ち回り閣議案件",
+   "url": "https://www.kantei.go.jp/jp/kakugi/2026/kakugi-2026122301.html",
+   "items": [
+    {
+     "section": "一般案件",
+     "title": "令和９年度の経済見通しと経済財政運営の基本的態度について",
+     "decision": "了解",
+     "offices": "内閣府本府"
+    }
+   ]
+  },
   {
    "id": "2026122201",
    "date": "2026-12-22",
