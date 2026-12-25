@@ -1,6 +1,6 @@
 {
  "note": "国会議員の一覧（全員を同じ項目で）。衆議院・参議院の公式の議員一覧から機械で作る（pipeline/people.py）。評価は書かない。",
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "shu": {
   "as_of": "2026-09-28",
   "count": 464,
@@ -10,7 +10,7 @@
   }
  },
  "san": {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "count": 246,
   "source": {
    "label": "参議院「議員一覧」第222回国会",
@@ -6958,11 +6958,9 @@
    "house": "参議院",
    "name": "伊勢崎 賢治",
    "yomi": "いせざき けんじ",
-   "kaiha": "いのちの党",
-   "kaiha_abbr": "い党",
-   "parties": [
-    "inochi"
-   ],
+   "kaiha": "各派に属しない議員",
+   "kaiha_abbr": "無所属",
+   "parties": [],
    "district": "比例",
    "elected_by": "比例代表",
    "term_end": "2031-07-28",
@@ -7352,11 +7350,9 @@
    "house": "参議院",
    "name": "大島 九州男",
    "yomi": "おおしま くすお",
-   "kaiha": "いのちの党",
-   "kaiha_abbr": "い党",
-   "parties": [
-    "inochi"
-   ],
+   "kaiha": "各派に属しない議員",
+   "kaiha_abbr": "無所属",
+   "parties": [],
    "district": "比例",
    "elected_by": "比例代表",
    "term_end": "2028-07-25",
@@ -7427,12 +7423,10 @@
    "house": "参議院",
    "name": "奥田 ふみよ",
    "yomi": "おくだ ふみよ",
-   "kaiha": "いのちの党",
-   "kaiha_abbr": "い党",
+   "kaiha": "各派に属しない議員",
+   "kaiha_abbr": "無所属",
    "name_registered": "遠藤 芙美代",
-   "parties": [
-    "inochi"
-   ],
+   "parties": [],
    "district": "比例",
    "elected_by": "比例代表",
    "term_end": "2031-07-28",
@@ -7806,11 +7800,9 @@
    "house": "参議院",
    "name": "木村 英子",
    "yomi": "きむら えいこ",
-   "kaiha": "いのちの党",
-   "kaiha_abbr": "い党",
-   "parties": [
-    "inochi"
-   ],
+   "kaiha": "各派に属しない議員",
+   "kaiha_abbr": "無所属",
+   "parties": [],
    "district": "比例",
    "elected_by": "比例代表",
    "term_end": "2031-07-28",
@@ -8847,11 +8839,9 @@
    "house": "参議院",
    "name": "天畠 大輔",
    "yomi": "てんばた だいすけ",
-   "kaiha": "いのちの党",
-   "kaiha_abbr": "い党",
-   "parties": [
-    "inochi"
-   ],
+   "kaiha": "各派に属しない議員",
+   "kaiha_abbr": "無所属",
+   "parties": [],
    "district": "比例",
    "elected_by": "比例代表",
    "term_end": "2028-07-25",
