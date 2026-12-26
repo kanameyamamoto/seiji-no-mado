@@ -1,6 +1,6 @@
 {
  "note": "国会議員の一覧（全員を同じ項目で）。衆議院・参議院の公式の議員一覧から機械で作る（pipeline/people.py）。評価は書かない。",
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "shu": {
   "as_of": "2026-09-28",
   "count": 464,
@@ -10,7 +10,7 @@
   }
  },
  "san": {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "count": 246,
   "source": {
    "label": "参議院「議員一覧」第222回国会",
@@ -6598,7 +6598,7 @@
    "name": "青木 愛",
    "yomi": "あおき あい",
    "kaiha": "立憲民主・無所属",
-   "kaiha_abbr": "立憲",
+   "kaiha_abbr": "自由",
    "parties": [
     "cdp"
    ],
@@ -7350,9 +7350,11 @@
    "house": "参議院",
    "name": "大島 九州男",
    "yomi": "おおしま くすお",
-   "kaiha": "各派に属しない議員",
-   "kaiha_abbr": "無所属",
-   "parties": [],
+   "kaiha": "立憲民主・無所属",
+   "kaiha_abbr": "自由",
+   "parties": [
+    "cdp"
+   ],
    "district": "比例",
    "elected_by": "比例代表",
    "term_end": "2028-07-25",
@@ -7786,7 +7788,7 @@
    "name": "木戸口 英司",
    "yomi": "きどぐち えいじ",
    "kaiha": "立憲民主・無所属",
-   "kaiha_abbr": "立憲",
+   "kaiha_abbr": "自由",
    "parties": [
     "cdp"
    ],
@@ -9201,7 +9203,7 @@
    "name": "羽田 次郎",
    "yomi": "はた じろう",
    "kaiha": "立憲民主・無所属",
-   "kaiha_abbr": "立憲",
+   "kaiha_abbr": "自由",
    "parties": [
     "cdp"
    ],
@@ -9939,7 +9941,7 @@
    "name": "森 ゆうこ",
    "yomi": "もり ゆうこ",
    "kaiha": "立憲民主・無所属",
-   "kaiha_abbr": "立憲",
+   "kaiha_abbr": "自由",
    "name_registered": "森 裕子",
    "parties": [
     "cdp"
@@ -10136,7 +10138,7 @@
    "name": "横沢 高徳",
    "yomi": "よこさわ たかのり",
    "kaiha": "立憲民主・無所属",
-   "kaiha_abbr": "立憲",
+   "kaiha_abbr": "自由",
    "parties": [
     "cdp"
    ],

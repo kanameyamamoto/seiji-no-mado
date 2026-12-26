@@ -12,12 +12,52 @@
   }
  ],
  "count_by_status": {
-  "意見募集中": 127,
-  "結果待ち": 81,
-  "結果公示": 257
+  "意見募集中": 143,
+  "結果待ち": 73,
+  "結果公示": 290
  },
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "items": [
+  {
+   "id": "495260333",
+   "title": "健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260333&Mode=0",
+   "published": "2026-12-26",
+   "deadline": "2027-01-25",
+   "category": "社会保険",
+   "office": "厚生労働省保険局保険課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260317",
+   "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行令第八十条第二項第五号の規定に基づき厚生労働大臣が指定する医薬品の種類等の一部を改正する件（案）及び胃腸薬製造販売承認基準の一部を改正する件（案）について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260317&Mode=0",
+   "published": "2026-12-26",
+   "deadline": "2027-01-25",
+   "category": "厚生",
+   "office": "厚生労働省医薬局医薬品審査管理課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261245",
+   "title": "「開発中の小型無操縦者航空機を用いて行う有償実証飛行における航空運送事業及び航空機使用事業の許可及び事業計画変更の認可審査要領（安全関係）I.2.1における「同等な方法」を示す通達」、「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する運航規程審査要領細則第１章３.における「同等な方法」を示す通達」及び「開発中の小型無操縦者航空機を用いて行う有償実証飛行（航空運送事業）に関する整備規程審査実施要領細則 I.2.における「同等な方法」を示す通達」に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261245&Mode=0",
+   "published": "2026-12-26",
+   "deadline": "2027-01-25",
+   "category": "航空",
+   "office": "国土交通省航空局安全部無人航空機安全課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261244",
+   "title": "「国土交通大臣が設置し、及び管理する空港の使用料に関する告示」、「国土交通大臣が設置し、及び管理する空港の使用料に関する告示の特例に関する告示」、「航行援助施設利用料に関する告示」及び「航行援助施設利用料に関する告示の特例に関する告示」の一部改正（案）に関する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261244&Mode=0",
+   "published": "2026-12-26",
+   "deadline": "2027-01-24",
+   "category": "航空",
+   "office": "国土交通省航空局",
+   "status": "意見募集中"
+  },
   {
    "id": "630300106",
    "title": "「商標法第４条第１項第２号及び第３号の規定に基づく告示案」に対する意見募集について",
@@ -26,6 +66,36 @@
    "deadline": "2027-01-24",
    "category": "産業一般",
    "office": "特許庁審査業務部商標課商標審査基準室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "595320149",
+   "title": "電気用品の技術上の基準を定める省令の解釈について及び電気用品の範囲等の解釈についての一部を改正する通達（案）等に対する意見公募",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320149&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-23",
+   "category": "国民生活の安全・安心の確保",
+   "office": "経済産業省産業保安・安全グループ　製品安全課　パブリックコメント担当",
+   "status": "意見募集中"
+  },
+  {
+   "id": "595320136",
+   "title": "電気用品安全法施行規則の一部を改正する省令 （案）等に対する意見公募",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320136&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-23",
+   "category": "国民生活の安全・安心の確保",
+   "office": "経済産業省大臣官房産業保安・安全グループ　製品安全課　パブリックコメント担当",
+   "status": "意見募集中"
+  },
+  {
+   "id": "595320135",
+   "title": "電気用品安全法施行令の一部を改正する政令案に対する意見公募",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=595320135&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-23",
+   "category": "国民生活の安全・安心の確保",
+   "office": "経済産業省大臣官房産業保安・安全グループ　製品安全課　パブリックコメント担当",
    "status": "意見募集中"
   },
   {
@@ -49,6 +119,26 @@
    "status": "意見募集中"
   },
   {
+   "id": "495260336",
+   "title": "医療法施行規則の一部を改正する省令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260336&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-24",
+   "category": "厚生",
+   "office": "厚生労働省医政局地域医療計画課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260335",
+   "title": "「臓器の移植に関する法律」の運用に関する指針の一部改正及び「脳死下での臓器提供事例に係る検証会議」における検証方法の見直しについて",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260335&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-24",
+   "category": "厚生",
+   "office": "厚生労働省健康・生活衛生局難病対策課移植医療対策推進室",
+   "status": "意見募集中"
+  },
+  {
    "id": "495260329",
    "title": "救済給付の現価に相当する額の算定方法の一部を改正する件（案）に関する御意見の募集について",
    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260329&Mode=0",
@@ -56,6 +146,86 @@
    "deadline": "2027-01-24",
    "category": "厚生",
    "office": "厚生労働省医薬局総務課医薬品副作用被害対策室",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260328",
+   "title": "介護保険法施行規則及び東日本大震災に対処するための特別の財政援助及び助成に関する法律の厚生労働省関係規定の施行等に関する省令の一部を改正する省令案及び厚生労働大臣が定める地域案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260328&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-05",
+   "category": "社会福祉",
+   "office": "厚生労働省老健局介護保険計画課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "495260326",
+   "title": "国民健康保険法施行令の一部を改正する政令案に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260326&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-12",
+   "category": "社会保険",
+   "office": "厚生労働省保険局国民健康保険課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "185001523",
+   "title": "「学校の『危機管理マニュアル』等の評価・見直しガイドライン」改訂案に関するパブリック・コメント（意見公募手続）の実施について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001523&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-24",
+   "category": "教育",
+   "office": "総合教育政策局男女共同参画共生社会学習・安全課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "185001522",
+   "title": "学校保健安全法施行規則の一部を改正する省令案に関するパブリック・コメント（意見公募手続）の実施について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001522&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-24",
+   "category": "教育",
+   "office": "総合教育政策局男女共同参画共生社会学習・安全課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "185001521",
+   "title": "「教育情報セキュリティポリシーに関するガイドライン」（改訂案）に関する意見募集の実施について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=185001521&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-07",
+   "category": "教育",
+   "office": "初等中等教育局参事官(デジタル学習基盤担当)付教育DX推進室校務データ連携企画係(内線3263）",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261043",
+   "title": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法の一部を改正する法律の施行に伴う関係政令の整備に関する政令案について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261043&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-24",
+   "category": "海運",
+   "office": "国土交通省海事局安全政策課意見募集担当",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261042",
+   "title": "「安定的な国際海上輸送の確保に向けた方策について」（案）（交通政策審議会海事分科会答申（案））に対する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261042&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-07",
+   "category": "海運",
+   "office": "国土交通省海事局外航課",
+   "status": "意見募集中"
+  },
+  {
+   "id": "155261041",
+   "title": "「安定的な国際海上輸送を確保するための造船業の基盤整備に向けた方策について」（案）（交通政策審議会海事分科会答申（案））に対する意見募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=155261041&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-07",
+   "category": "海運",
+   "office": "国土交通省海事局船舶産業課",
    "status": "意見募集中"
   },
   {
@@ -69,8 +239,18 @@
    "status": "意見募集中"
   },
   {
+   "id": "095261040",
+   "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案（法第７条関係）に関する御意見の募集について",
+   "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261040&Mode=0",
+   "published": "2026-12-25",
+   "deadline": "2027-01-24",
+   "category": "国民生活の安全・安心の確保",
+   "office": "内閣府政策統括官（経済安保担当）",
+   "status": "意見募集中"
+  },
+  {
    "id": "095261030",
-   "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案に関する御意見の募集について",
+   "title": "経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令の一部を改正する政令案(法第50条及び第66条関係)に関する御意見の募集について",
    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=095261030&Mode=0",
    "published": "2026-12-25",
    "deadline": "2027-01-23",
@@ -133,7 +313,7 @@
    "title": "厚生労働大臣が定める現物給与の価額の一部を改正する件（案）に関する御意見の募集について",
    "url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCMMSTDETAIL&id=495260290&Mode=0",
    "published": "2026-12-24",
-   "deadline": "2027-01-23",
+   "deadline": "2027-01-24",
    "category": "社会保険",
    "office": "年金局事業管理課法令係",
    "status": "意見募集中"
@@ -1336,7 +1516,7 @@
    "deadline": "2026-12-25",
    "category": "海運",
    "office": "海上保安庁交通部航行安全課（０３－３５９１－６３６１）",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "620340105",
@@ -1376,7 +1556,7 @@
    "deadline": "2026-12-25",
    "category": "陸運",
    "office": "国土交通省　物流・自動車局　自動車整備課",
-   "status": "意見募集中"
+   "status": "結果待ち"
   },
   {
    "id": "145210798",
@@ -1565,7 +1745,12 @@
    "deadline": "2026-12-19",
    "category": "陸運",
    "office": "国土交通省物流・自動車局車両基準・国際課",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "道路運送車両の保安基準等の一部を改正する省令案、道路運送車両の保安基準の細目を定める告示等の一部を改正する告示案及び走行環境条件の付与の実施要領について（依命通達）の一部を改正する案について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155260936&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 95,
+   "promulgated": "2026-12-25"
   },
   {
    "id": "145210802",
@@ -1770,7 +1955,12 @@
    "deadline": "2026-12-13",
    "category": "陸運",
    "office": "国土交通省物流・自動車局車両基準・国際課",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "自動車の燃費性能の評価及び公表に関する実施要領の一部を改正する告示案について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155260938&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 8,
+   "promulgated": "2026-12-25"
   },
   {
    "id": "155260731",
@@ -1790,7 +1980,12 @@
    "deadline": "2026-12-14",
    "category": "地方自治",
    "office": "総務省自治財政局調整課",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "地方公共団体の手数料の標準に関する政令の一部を改正する政令案及び地方公共団体の手数料の標準に関する政令に規定する総務省令で定める金額等を定める省令の一部を改正する省令案に対する意見募集の結果",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210801&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 31,
+   "promulgated": "2026-12-25"
   },
   {
    "id": "300090078",
@@ -1815,7 +2010,12 @@
    "deadline": "2026-12-12",
    "category": "行政手続",
    "office": "デジタル庁デジタル社会共通機能グループ",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "「預貯金者の意思に基づく個人番号の利用による預貯金口座の管理等に関する法律施行規則の一部を改正する命令案」に対する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=290610302&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 14,
+   "promulgated": "2026-12-25"
   },
   {
    "id": "290610301",
@@ -1825,7 +2025,12 @@
    "deadline": "2026-12-12",
    "category": "行政手続",
    "office": "デジタル庁デジタル社会共通機能グループ",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "「公的給付の支給等の迅速かつ確実な実施のための預貯金口座の登録等に関する法律施行規則の一部を改正する庁令案」に対する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=290610301&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 16,
+   "promulgated": "2026-12-25"
   },
   {
    "id": "195260082",
@@ -1935,7 +2140,12 @@
    "deadline": "2026-12-10",
    "category": "建築、住宅",
    "office": "国土交通省　住宅局住宅総合整備課",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "特定優良賃貸住宅の供給の促進に関する法律施行規則等の一部を改正する省令案に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155260726&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 5,
+   "promulgated": "2026-12-25"
   },
   {
    "id": "155260510",
@@ -2020,7 +2230,12 @@
    "deadline": "2026-12-07",
    "category": "消防",
    "office": "総務省消防庁予防課危険物保安室(",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "危険物の規制に関する規則の一部を改正する省令（案）等に対する意見公募の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=860202606&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 11,
+   "promulgated": "2026-12-25"
   },
   {
    "id": "145210795",
@@ -2030,7 +2245,11 @@
    "deadline": "2026-12-07",
    "category": "電気通信",
    "office": "総合通信基盤局電気通信事業部データ通信課",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "「移動系通信事業者が提供するインターネット接続サービスの実効速度計測手法及び利用者への情報提供手法等に関するガイドライン」の改正案に対する意見募集の結果及び改正ガイドラインの公表",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210795&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 14
   },
   {
    "id": "595320122",
@@ -2239,7 +2458,12 @@
    "deadline": "2026-12-04",
    "category": "国家公務員",
    "office": "財務省主計局給与共済課給与第５係",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "国家公務員等の旅費支給規程の一部を改正する省令案に対する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=395085002&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 23,
+   "promulgated": "2026-12-25"
   },
   {
    "id": "195260077",
@@ -2274,7 +2498,26 @@
    "deadline": "2026-11-18",
    "category": "建築、住宅",
    "office": "国土交通省住宅局建築指導課",
-   "status": "結果待ち"
+   "status": "結果公示",
+   "result_title": "「建築ライフサイクルDX戦略」の策定に向けた意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155260728&Mode=1",
+   "result_date": "2026-12-25",
+   "opinions": 140,
+   "promulgated": "2026-12-25"
+  },
+  {
+   "id": "495260248",
+   "title": "栄養士法施行規則の一部を改正する省令案",
+   "result_title": "栄養士法施行規則の一部を改正する省令案に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260248&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-11-03",
+   "deadline": "2026-12-04",
+   "category": "厚生",
+   "office": "厚生労働省健康・生活衛生局健康課",
+   "opinions": 41,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
   },
   {
    "id": "595320120",
@@ -2316,6 +2559,48 @@
    "office": "文化庁著作権課",
    "opinions": 10,
    "promulgated": "2026-12-18",
+   "status": "結果公示"
+  },
+  {
+   "id": "141000246",
+   "title": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律第三条第二項及び第四項の規定に基づき内閣総理大臣及び文部科学大臣が定める施設の設備及び運営に関する基準の一部を改正する件案に関する御意見の募集の結果について",
+   "result_title": "就学前の子どもに関する教育、保育等の総合的な提供の推進に関する法律第三条第二項及び第四項の規定に基づき内閣総理大臣及び文部科学大臣が定める施設の設備及び運営に関する基準の一部を改正する件案に関する御意見の募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=141000246&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-11-02",
+   "deadline": "2026-12-01",
+   "category": "社会福祉",
+   "office": "こども家庭庁成育局保育政策課企画法令第一係",
+   "opinions": 30,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
+   "id": "141000245",
+   "title": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準の一部を改正する命令案に関する御意見の募集の結果について",
+   "result_title": "幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準の一部を改正する命令案に関する御意見の募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=141000245&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-11-02",
+   "deadline": "2026-12-01",
+   "category": "社会福祉",
+   "office": "こども家庭庁成育局保育政策課企画法令第一係",
+   "opinions": 10,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
+   "id": "141000244",
+   "title": "児童福祉施設の設備及び運営に関する基準の一部を改正する内閣府令案に関する御意見の募集の結果について",
+   "result_title": "児童福祉施設の設備及び運営に関する基準の一部を改正する内閣府令案に関する御意見の募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=141000244&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-11-02",
+   "deadline": "2026-12-01",
+   "category": "社会福祉",
+   "office": "こども家庭庁成育局保育政策課企画法令第一係",
+   "opinions": 362,
+   "promulgated": "2026-12-25",
    "status": "結果公示"
   },
   {
@@ -2375,6 +2660,34 @@
    "status": "結果公示"
   },
   {
+   "id": "410080069",
+   "title": "「法人税基本通達の制定について」（法令解釈通達）ほか１件の一部改正（案）に対する意見公募の結果について",
+   "result_title": "「法人税基本通達の制定について」（法令解釈通達）ほか１件の一部改正（案）に対する意見公募の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=410080069&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-30",
+   "deadline": "2026-11-28",
+   "category": "国税",
+   "office": "国税庁課税部法人課税課審理第一係",
+   "opinions": 8,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
+   "id": "155260729",
+   "title": "畜舎等の建築等及び利用の特例に関する法律施行規則の一部を改正する省令案",
+   "result_title": "畜舎等の建築等及び利用の特例に関する法律施行規則の一部を改正する省令案に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155260729&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-30",
+   "deadline": "2026-11-29",
+   "category": "建築、住宅",
+   "office": "国土交通省住宅局建築指導課",
+   "opinions": 3,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
    "id": "145210787",
    "title": "ブロードバンドに関するユニバーサルサービス制度に基づく交付金の額及び交付方法の認可並びに負担金の額及び徴収方法の認可",
    "result_title": "ブロードバンドに関するユニバーサルサービス制度に基づく交付金の額及び交付方法の認可並びに負担金の額及び徴収方法の認可に対する意見募集の結果について",
@@ -2400,6 +2713,19 @@
    "office": "海上保安庁交通部航行安全課（０３－３５９１－６３６１）",
    "opinions": 1,
    "promulgated": "2026-12-22",
+   "status": "結果公示"
+  },
+  {
+   "id": "620340016",
+   "title": "液化石油ガスの保安の確保及び取引の適正化に関する法律施行規則（平成９年通商産業省令第１１号）の運用及び解釈の基準について（案）等に対する意見公募の結果について",
+   "result_title": "液化石油ガスの保安の確保及び取引の適正化に関する法律施行規則（平成９年通商産業省令第１１号）の運用及び解釈の基準について（案）等に対する意見公募の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=620340016&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-29",
+   "deadline": "2026-11-27",
+   "category": "工業",
+   "office": "資源エネルギー庁資源・燃料部　燃料流通政策室　パブリックコメント担当",
+   "opinions": 64,
    "status": "結果公示"
   },
   {
@@ -2486,6 +2812,34 @@
    "status": "結果公示"
   },
   {
+   "id": "495260234",
+   "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令案",
+   "result_title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則の一部を改正する省令案に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260234&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-28",
+   "deadline": "2026-11-27",
+   "category": "厚生",
+   "office": "医薬局監視指導・麻薬対策課",
+   "opinions": 2,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
+   "id": "145210788",
+   "title": "「MVNOに係る電気通信事業法及び電波法の適用関係に関するガイドライン」改定案に対する意見募集の結果",
+   "result_title": "「MVNOに係る電気通信事業法及び電波法の適用関係に関するガイドライン」改定案に対する意見募集の結果",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210788&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-28",
+   "deadline": "2026-11-26",
+   "category": "電気通信",
+   "office": "総務省総合通信基盤局電気通信事業部料金サービス課",
+   "opinions": 11,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
    "id": "595320115",
    "title": "冷凍保安規則等の一部を改正する省令（案）",
    "result_title": "冷凍保安規則等の一部を改正する省令（案）に対する意見募集の結果について",
@@ -2511,6 +2865,34 @@
    "office": "厚生労働省医政局医療経営改革課",
    "opinions": 3,
    "promulgated": "2026-12-24",
+   "status": "結果公示"
+  },
+  {
+   "id": "495260211",
+   "title": "地域における医療及び介護の総合的な確保の促進に関する法律施行規則の一部を改正する省令案",
+   "result_title": "地域における医療及び介護の総合的な確保の促進に関する法律施行規則の一部を改正する省令案に関する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260211&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-27",
+   "deadline": "2026-11-27",
+   "category": "厚生",
+   "office": "厚生労働省医政局医療経営改革課",
+   "opinions": 12,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
+   "id": "145210792",
+   "title": "「電子政府における調達のために参照すべき暗号のリスト（CRYPTREC暗号リスト）」の改定(PQC対応)に対する意見募集の結果及びCRYPTREC暗号リストの改定版の公表",
+   "result_title": "「電子政府における調達のために参照すべき暗号のリスト（CRYPTREC暗号リスト）」の改定(PQC対応)に対する意見募集の結果及びCRYPTREC暗号リストの改定版の公表",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210792&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-27",
+   "deadline": "2026-11-11",
+   "category": "IT社会化推進",
+   "office": "総務省（サイバーセキュリティ統括官室）",
+   "opinions": 26,
+   "promulgated": "2026-12-25",
    "status": "結果公示"
   },
   {
@@ -2871,6 +3253,20 @@
    "status": "結果公示"
   },
   {
+   "id": "495260209",
+   "title": "健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係告示の整備に関する告示案に関する意見募集結果について",
+   "result_title": "健康保険法等の一部を改正する法律の施行に伴う厚生労働省関係告示の整備に関する告示案に関する意見募集結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260209&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-15",
+   "deadline": "2026-11-16",
+   "category": "厚生",
+   "office": "厚生労働省医政局医療経営改革課",
+   "opinions": 7,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
    "id": "155261238",
    "title": "「航空運送事業等の安全監査に関する基本方針」の一部改正及び関連通達の制定",
    "result_title": "「航空運送事業等の安全監査に関する基本方針」の一部改正及び関連通達の制定に関する意見募集の結果について",
@@ -2994,6 +3390,19 @@
    "office": "水産庁資源管理部漁獲監理官付（資源管理推進室）",
    "opinions": 5,
    "promulgated": "2026-12-08",
+   "status": "結果公示"
+  },
+  {
+   "id": "495260217",
+   "title": "男女雇用機会均等対策基本方針",
+   "result_title": "男女雇用機会均等対策基本方針",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260217&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-09",
+   "deadline": "2026-11-07",
+   "category": "労働",
+   "office": "厚生労働省雇用環境・均等局雇用機会均等課",
+   "opinions": 55,
    "status": "結果公示"
   },
   {
@@ -3160,6 +3569,19 @@
    "office": "国土交通省物流・自動車局車両基準・国際課",
    "opinions": 4,
    "promulgated": "2026-12-15",
+   "status": "結果公示"
+  },
+  {
+   "id": "620340011",
+   "title": "二酸化炭素の貯留事業に関する法律に基づく貯留事業の実施に係るガイドライン（案）に対する意見公募の結果について",
+   "result_title": "二酸化炭素の貯留事業に関する法律に基づく貯留事業の実施に係るガイドライン（案）に対する意見公募の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=620340011&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-10-02",
+   "deadline": "2026-10-31",
+   "category": "工業",
+   "office": "経済産業省資源エネルギー庁資源・燃料部燃料環境適合利用推進課",
+   "opinions": 35,
    "status": "結果公示"
   },
   {
@@ -3802,6 +4224,20 @@
    "status": "結果公示"
   },
   {
+   "id": "225026064",
+   "title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令」等の公布及びパブリックコメントの結果について",
+   "result_title": "「財務諸表等の用語、様式及び作成方法に関する規則等の一部を改正する内閣府令」等の公布及びパブリックコメントの結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=225026064&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-09-15",
+   "deadline": "2026-10-16",
+   "category": "金融、保険",
+   "office": "金融庁",
+   "opinions": 6,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
    "id": "195260057",
    "title": "「環境影響評価法の経過措置に係る書類であってその作成の根拠が条例又は地方公共団体に係る行政指導等であるものを指定する件」に関する意見の募集（パブリックコメント）の結果について",
    "result_title": "「環境影響評価法の経過措置に係る書類であってその作成の根拠が条例又は地方公共団体に係る行政指導等であるものを指定する件」に関する意見の募集（パブリックコメント）の結果について",
@@ -4179,6 +4615,20 @@
    "status": "結果公示"
   },
   {
+   "id": "145210742",
+   "title": "電気通信事業法施行規則等の一部を改正する省令案等（新たなユニバーサルサービス制度に係る規定の整備）",
+   "result_title": "電気通信事業法施行規則等の一部を改正する省令案等（新たなユニバーサルサービス制度に係る規定の整備）に対する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210742&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-08-29",
+   "deadline": "2026-10-02",
+   "category": "電気通信",
+   "office": "総務省総合通信基盤局電気通信事業部基盤整備促進課",
+   "opinions": 14,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
    "id": "550004399",
    "title": "「飼料及び飼料添加物の成分規格等に関する省令の一部改正案についての意見・情報の募集」の結果について",
    "result_title": "「飼料及び飼料添加物の成分規格等に関する省令の一部改正案についての意見・情報の募集」の結果について",
@@ -4272,6 +4722,20 @@
    "category": "厚生",
    "office": "厚生労働省大臣官房厚生科学課",
    "opinions": 66,
+   "status": "結果公示"
+  },
+  {
+   "id": "155261228",
+   "title": "「事業場認定に関する一般方針」等の一部改正に対する結果告示について",
+   "result_title": "「事業場認定に関する一般方針」等の一部改正に対する結果告示について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=155261228&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-08-25",
+   "deadline": "2026-09-24",
+   "category": "航空",
+   "office": "国土交通省航空局安全部安全政策課",
+   "opinions": 8,
+   "promulgated": "2026-12-25",
    "status": "結果公示"
   },
   {
@@ -4451,6 +4915,20 @@
    "office": "厚生労働省保険局医療課",
    "opinions": 16,
    "promulgated": "2026-12-18",
+   "status": "結果公示"
+  },
+  {
+   "id": "145210762",
+   "title": "地方財政法施行令の一部を改正する政令（案）等",
+   "result_title": "地方財政法施行令の一部を改正する政令（案）等に対する意見募集の結果について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=145210762&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "2026-08-01",
+   "deadline": "2026-09-04",
+   "category": "地方財政、地方税",
+   "office": "自治財政局地方債課",
+   "opinions": 8,
+   "promulgated": "2026-12-25",
    "status": "結果公示"
   },
   {
@@ -4756,6 +5234,20 @@
    "status": "結果公示"
   },
   {
+   "id": "640230108",
+   "title": "中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令",
+   "result_title": "中小企業における経営の承継の円滑化に関する法律施行規則の一部を改正する省令",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=640230108&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "",
+   "deadline": "",
+   "category": "産業一般",
+   "office": "経済産業省中小企業庁事業環境部財務課",
+   "opinions": 0,
+   "promulgated": "2026-12-28",
+   "status": "結果公示"
+  },
+  {
    "id": "595320144",
    "title": "脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律施行規則の一部を改正する省令について",
    "result_title": "脱炭素成長型経済構造への円滑な移行のための低炭素水素等の供給及び利用の促進に関する法律施行規則の一部を改正する省令について",
@@ -4840,6 +5332,20 @@
    "status": "結果公示"
   },
   {
+   "id": "495260334",
+   "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第二十三条の二の五第七項第一号に規定する医療機器又は体外診断用医薬品の区分を定める省令の一部を改正する省令の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律第二十三条の二の五第七項第一号に規定する医療機器又は体外診断用医薬品の区分を定める省令の一部を改正する省令の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260334&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "",
+   "deadline": "",
+   "category": "厚生",
+   "office": "厚生労働省医薬局監視指導・麻薬対策課",
+   "opinions": 0,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
    "id": "495260331",
    "title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律関係手数料令第十二条第一項第一号イ（１）の規定に基づき特別の注意を要するものとして厚生労働大臣の指定する高度管理医療機器の一部を改正する件の制定に際し、意見公募手続を実施しなかった理由について",
    "result_title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律関係手数料令第十二条第一項第一号イ（１）の規定に基づき特別の注意を要するものとして厚生労働大臣の指定する高度管理医療機器の一部を改正する件の制定に際し、意見公募手続を実施しなかった理由について",
@@ -4921,6 +5427,20 @@
    "office": "厚生労働省医薬局医薬品審査管理課",
    "opinions": 0,
    "promulgated": "2026-12-24",
+   "status": "結果公示"
+  },
+  {
+   "id": "495260318",
+   "title": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係法律の整備等に関する法律第十九条第二項の厚生労働大臣の定める率及び失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係政令の整備等に関する政令第十七条の規定に基づく厚生労働大臣が定める事業を廃止する件の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_title": "失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係法律の整備等に関する法律第十九条第二項の厚生労働大臣の定める率及び失業保険法及び労働者災害補償保険法の一部を改正する法律及び労働保険の保険料の徴収等に関する法律の施行に伴う関係政令の整備等に関する政令第十七条の規定に基づく厚生労働大臣が定める事業を廃止する件の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=495260318&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "",
+   "deadline": "",
+   "category": "労働",
+   "office": "厚生労働省労働基準局労災管理課",
+   "opinions": 0,
+   "promulgated": "2026-12-25",
    "status": "結果公示"
   },
   {
@@ -5540,6 +6060,20 @@
    "status": "結果公示"
   },
   {
+   "id": "225026077",
+   "title": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について",
+   "result_title": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=225026077&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "",
+   "deadline": "",
+   "category": "金融、保険",
+   "office": "金融庁総合政策課",
+   "opinions": 0,
+   "promulgated": "2026-12-25",
+   "status": "結果公示"
+  },
+  {
    "id": "225026071",
    "title": "「金融商品取引業者等向けの総合的な監督指針」の改正及び公表について",
    "result_title": "「金融商品取引業者等向けの総合的な監督指針」の改正及び公表について",
@@ -5663,6 +6197,20 @@
    "office": "総務省総合通信基盤局電波部基幹・衛星移動通信課重要無線室",
    "opinions": 0,
    "promulgated": "2026-11-02",
+   "status": "結果公示"
+  },
+  {
+   "id": "095261010",
+   "title": "人工衛星等の打上げ及び人工衛星の管理に関する法律等の一部を改正する法律の施行に伴う関係政令の整理等に関する政令の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_title": "人工衛星等の打上げ及び人工衛星の管理に関する法律等の一部を改正する法律の施行に伴う関係政令の整理等に関する政令の制定に際し、意見公募手続を実施しなかった理由について",
+   "result_url": "https://public-comment.e-gov.go.jp/servlet/Public?CLASSNAME=PCM1040&id=095261010&Mode=1",
+   "result_date": "2026-12-25",
+   "published": "",
+   "deadline": "",
+   "category": "その他",
+   "office": "内閣府宇宙開発戦略推進事務局　宇宙活動法担当",
+   "opinions": 0,
+   "promulgated": "2026-12-25",
    "status": "結果公示"
   },
   {
