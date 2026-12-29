@@ -1,8 +1,8 @@
 {
  "note": "国会議員の一覧（全員を同じ項目で）。衆議院・参議院の公式の議員一覧から機械で作る（pipeline/people.py）。評価は書かない。",
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "shu": {
-  "as_of": "2026-09-28",
+  "as_of": "2026-12-28",
   "count": 464,
   "source": {
    "label": "衆議院「議員一覧（五十音順）」",
@@ -10,7 +10,7 @@
   }
  },
  "san": {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "count": 246,
   "source": {
    "label": "参議院「議員一覧」第222回国会",
@@ -291,13 +291,9 @@
    "house": "衆議院",
    "name": "有田 芳生",
    "yomi": "ありた よしふ",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "東北ブロック",
    "elected_by": "比例代表",
    "terms": "2（参2）"
@@ -1205,13 +1201,9 @@
    "house": "衆議院",
    "name": "大島 敦",
    "yomi": "おおしま あつし",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "無所属",
+   "kaiha_abbr": "無",
+   "parties": [],
    "district": "北関東ブロック",
    "elected_by": "比例代表",
    "terms": "10"
@@ -1449,13 +1441,9 @@
    "house": "衆議院",
    "name": "落合 貴之",
    "yomi": "おちあい たかゆき",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "東京ブロック",
    "elected_by": "比例代表",
    "terms": "5"
@@ -1733,13 +1721,9 @@
    "house": "衆議院",
    "name": "金子 恵美",
    "yomi": "かねこ えみ",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "東北ブロック",
    "elected_by": "比例代表",
    "terms": "5（参1）"
@@ -1805,13 +1789,9 @@
    "house": "衆議院",
    "name": "神谷 裕",
    "yomi": "かみや ひろし",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "北海道10区",
    "elected_by": "小選挙区",
    "terms": "4"
@@ -1989,13 +1969,9 @@
    "house": "衆議院",
    "name": "菊田 真紀子",
    "yomi": "きくた まきこ",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "北陸信越ブロック",
    "elected_by": "比例代表",
    "terms": "9"
@@ -2847,13 +2823,9 @@
    "house": "衆議院",
    "name": "階 猛",
    "yomi": "しな たけし",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "無所属",
+   "kaiha_abbr": "無",
+   "parties": [],
    "district": "岩手1区",
    "elected_by": "小選挙区",
    "terms": "8"
@@ -3467,13 +3439,9 @@
    "house": "衆議院",
    "name": "田嶋 要",
    "yomi": "たじま かなめ",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "南関東ブロック",
    "elected_by": "比例代表",
    "terms": "9"
@@ -4147,13 +4115,9 @@
    "house": "衆議院",
    "name": "長妻 昭",
    "yomi": "ながつま あきら",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "東京ブロック",
    "elected_by": "比例代表",
    "terms": "10"
@@ -4445,13 +4409,9 @@
    "house": "衆議院",
    "name": "西村 智奈美",
    "yomi": "にしむら ちなみ",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "北陸信越ブロック",
    "elected_by": "比例代表",
    "terms": "8"
@@ -4633,13 +4593,9 @@
    "house": "衆議院",
    "name": "野間 健",
    "yomi": "のま たけし",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "鹿児島3区",
    "elected_by": "小選挙区",
    "terms": "5"
@@ -6483,13 +6439,9 @@
    "house": "衆議院",
    "name": "早稲田 ゆき",
    "yomi": "わせだ ゆき",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "南関東ブロック",
    "elected_by": "比例代表",
    "terms": "4"
@@ -6567,13 +6519,9 @@
    "house": "衆議院",
    "name": "渡辺 創",
    "yomi": "わたなべ そう",
-   "kaiha": "中道",
-   "kaiha_abbr": "中道",
-   "parties": [
-    "chudo",
-    "komei",
-    "drp"
-   ],
+   "kaiha": "立憲民主党・無所属",
+   "kaiha_abbr": "立憲",
+   "parties": [],
    "district": "宮崎1区",
    "elected_by": "小選挙区",
    "terms": "3"
